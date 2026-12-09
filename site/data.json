@@ -1,7 +1,117 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-09T09:55:40.675Z",
+  "generatedAt": "2026-12-09T12:48:31.083Z",
   "repos": [
+    {
+      "name": "env-attr-cleaner",
+      "url": "https://github.com/techmefr/env-attr-cleaner",
+      "description": "Strips test-only data-test-* attributes from production builds. Zero runtime cost, multi-bundler unplugin.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-09T10:08:09Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-09T10:08:10Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "HeryJs",
+      "url": "https://github.com/techmefr/HeryJs",
+      "description": "The batteries-included framework for NestJS: generate secured, multi-tenant resources from a blueprint, then own every line. Auth, RBAC, Postgres RLS, jobs, real time, vector search, OpenAPI.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-09T10:05:56Z",
+      "archived": false,
+      "stars": 1,
+      "openIssues": 1,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-09T10:05:59Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 1,
+        "high": 4,
+        "medium": 1,
+        "low": 1
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "familist",
+      "url": "https://github.com/techmefr/familist",
+      "description": "FamiList — a household shopping list that reorders itself along the real aisle layout of each shop. Svelte + Capacitor, web and native mobile.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-09T09:59:42Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 6,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-09T09:59:44Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-09T09:59:03Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-09T09:59:09Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
     {
       "name": "nexdk",
       "url": "https://github.com/techmefr/nexdk",
@@ -14,7 +124,7 @@
       "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-02T14:43:44Z"
+        "since": "2026-12-09T09:55:35Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -56,93 +166,6 @@
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "HeryJs",
-      "url": "https://github.com/techmefr/HeryJs",
-      "description": "The batteries-included framework for NestJS: generate secured, multi-tenant resources from a blueprint, then own every line. Auth, RBAC, Postgres RLS, jobs, real time, vector search, OpenAPI.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-09T09:52:51Z",
-      "archived": false,
-      "stars": 1,
-      "openIssues": 2,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-11-27T09:27:00Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 1
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_open"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "familist",
-      "url": "https://github.com/techmefr/familist",
-      "description": "FamiList — a household shopping list that reorders itself along the real aisle layout of each shop. Svelte + Capacitor, web and native mobile.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-09T09:51:47Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 7,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-02T15:19:55Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 1
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_open"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "env-attr-cleaner",
-      "url": "https://github.com/techmefr/env-attr-cleaner",
-      "description": "Strips test-only data-test-* attributes from production builds. Zero runtime cost, multi-bundler unplugin.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-09T09:50:41Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 1,
-      "pages": false,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-08T14:45:20Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 1
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_open"
-      ],
-      "verdict": "maintain",
       "note": ""
     },
     {
