@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title">Repo Watch</title>
+  <meta name="description" content="Health, security alerts and CI status of public repositories, with a keep, maintain, rebuild or archive verdict.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#table" data-i18n="skip">Aller au tableau</a>
+  <header class="top">
+    <div>
+      <h1 data-i18n="title">Repo Watch</h1>
+      <p class="muted" id="generated"></p>
+    </div>
+    <label class="lang">
+      <span data-i18n="language">Langue</span>
+      <select id="lang">
+        <option value="fr">Français</option>
+        <option value="en">English</option>
+      </select>
+    </label>
+  </header>
+
+  <main>
+    <section aria-labelledby="summary-title">
+      <h2 id="summary-title" class="sr-only" data-i18n="summary">Synthèse</h2>
+      <ul class="cards" id="cards"></ul>
+    </section>
+
+    <section class="tools" aria-label="Filtres">
+      <label class="search">
+        <span data-i18n="search">Rechercher</span>
+        <input type="search" id="search" autocomplete="off">
+      </label>
+      <div class="chips" id="chips" role="group" aria-labelledby="chips-title">
+        <span id="chips-title" class="muted" data-i18n="verdictFilter">Verdict</span>
+      </div>
+    </section>
+
+    <div class="table-wrap" id="table" tabindex="-1">
+      <table>
+        <caption class="sr-only" data-i18n="caption">Dépôts publics et leur état de santé</caption>
+        <thead>
+          <tr id="head"></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p class="empty" id="empty" hidden data-i18n="empty">Aucun dépôt ne correspond.</p>
+    </div>
+
+    <section class="legend" aria-labelledby="legend-title">
+      <h2 id="legend-title" data-i18n="legendTitle">Comment le verdict est calculé</h2>
+      <ul id="legend"></ul>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

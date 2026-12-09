@@ -1,0 +1,792 @@
+{
+  "owner": "techmefr",
+  "generatedAt": "2026-12-09T09:55:40.675Z",
+  "repos": [
+    {
+      "name": "nexdk",
+      "url": "https://github.com/techmefr/nexdk",
+      "description": "A backend-agnostic frontend SDK: REST, GraphQL and WebSocket through one grammar.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-09T09:55:34Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-02T14:43:44Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_open"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "hexgoden",
+      "url": "https://github.com/techmefr/hexgoden",
+      "description": "Zen low-poly pastel god game: shape the weather of a hexagonal planet and watch life evolve on its own. Svelte, Three.js, PWA.",
+      "language": "HTML",
+      "pushedAt": "2026-12-09T09:53:27Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-09T09:53:28Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "HeryJs",
+      "url": "https://github.com/techmefr/HeryJs",
+      "description": "The batteries-included framework for NestJS: generate secured, multi-tenant resources from a blueprint, then own every line. Auth, RBAC, Postgres RLS, jobs, real time, vector search, OpenAPI.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-09T09:52:51Z",
+      "archived": false,
+      "stars": 1,
+      "openIssues": 2,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-11-27T09:27:00Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_open"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "familist",
+      "url": "https://github.com/techmefr/familist",
+      "description": "FamiList — a household shopping list that reorders itself along the real aisle layout of each shop. Svelte + Capacitor, web and native mobile.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-09T09:51:47Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 7,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-02T15:19:55Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_open"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "env-attr-cleaner",
+      "url": "https://github.com/techmefr/env-attr-cleaner",
+      "description": "Strips test-only data-test-* attributes from production builds. Zero runtime cost, multi-bundler unplugin.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-09T09:50:41Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 1,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-08T14:45:20Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_open"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "charpente",
+      "url": "https://github.com/techmefr/charpente",
+      "description": "Pure CSS skeleton loaders: no runtime JS, 35 themes, motions and timing in one config, dark mode and seasonal themes by date.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-09T09:40:05Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 2,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-09T09:40:07Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 0
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_open"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "lumia",
+      "url": "https://github.com/techmefr/lumia",
+      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-09T09:40:01Z",
+      "archived": false,
+      "stars": 4,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-08T14:45:27Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "maki-story",
+      "url": "https://github.com/techmefr/maki-story",
+      "description": "Maki Story: paper books read aloud by the people you love. Family audio books app where each voice has its own color. Nuxt 4 + Capacitor.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-08T15:10:42Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 10,
+      "pages": false,
+      "ci": {
+        "state": "failure",
+        "since": "2026-10-19T14:14:36Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "ci_red"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "kodilo",
+      "url": "https://github.com/techmefr/kodilo",
+      "description": "A collection of open-source developer tools that run entirely in your browser: no sign-up, no account, no tracking.",
+      "language": "Astro",
+      "pushedAt": "2026-12-08T15:00:57Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 5,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-08T15:00:59Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "forge-ops",
+      "url": "https://github.com/techmefr/forge-ops",
+      "description": "Story-driven board that runs coding agents (Claude Code, Codex) on user stories and refuses to let a story advance without proof: every story has a twin test story, every checkpoint needs an evidence file, steps are enforced server-side, and the last gate is human.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-08T14:16:27Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 4,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-08T14:16:28Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "techmefr",
+      "url": "https://github.com/techmefr/techmefr",
+      "description": "",
+      "language": "",
+      "pushedAt": "2026-12-08T13:44:53Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-08T13:44:33Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "au-loup-numerique",
+      "url": "https://github.com/techmefr/au-loup-numerique",
+      "description": "",
+      "language": "JavaScript",
+      "pushedAt": "2026-11-30T16:41:02Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-11-30T16:38:50Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "mentis",
+      "url": "https://github.com/techmefr/mentis",
+      "description": "Harness-neutral skills and blocks for AI coding agents: 458 skills, 55 business blocks, 35 agents, a fresh-context gate where default = failure, spec-kit as the one spec process.",
+      "language": "Python",
+      "pushedAt": "2026-11-30T14:53:44Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 1,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-11-19T15:31:21Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "shamock",
+      "url": "https://github.com/techmefr/shamock",
+      "description": "Schema-driven mock/fallback engine — validate fixtures against any Standard Schema, optional MirageJS server.",
+      "language": "TypeScript",
+      "pushedAt": "2026-11-30T14:53:29Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-11-27T09:27:46Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "amiludo",
+      "url": "https://github.com/techmefr/amiludo",
+      "description": "🎲 amiLudo — open-source board game night companion (Flutter: Android, iOS, web). Scores, dice, timers, teams, game shelf, friends, game suggestions, rooms joined by QR code and game nights with sign-ups. Offline first, no ads.",
+      "language": "Dart",
+      "pushedAt": "2026-11-30T14:52:29Z",
+      "archived": false,
+      "stars": 2,
+      "openIssues": 2,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-11-13T15:28:27Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "beepr",
+      "url": "https://github.com/techmefr/beepr",
+      "description": "A tiny, typed event/notify engine — one handler contract, composable adapters, zero framework lock-in.",
+      "language": "TypeScript",
+      "pushedAt": "2026-11-27T09:29:53Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-11-27T09:27:36Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "dialectr",
+      "url": "https://github.com/techmefr/dialectr",
+      "description": "One query, any dialect. Zero-dependency TypeScript query builder compiling to Lomkit, PocketBase and Strapi.",
+      "language": "TypeScript",
+      "pushedAt": "2026-11-27T09:29:18Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-11-27T09:27:16Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "toy-derby",
+      "url": "https://github.com/techmefr/toy-derby",
+      "description": "",
+      "language": "CSS",
+      "pushedAt": "2026-11-27T08:55:47Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "none",
+        "since": null
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [
+        "no_ci"
+      ],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "dektivo",
+      "url": "https://github.com/techmefr/dektivo",
+      "description": "",
+      "language": "",
+      "pushedAt": "2026-11-26T02:05:43Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 2,
+      "pages": false,
+      "ci": {
+        "state": "none",
+        "since": null
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [
+        "no_ci"
+      ],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "Donjon-des-phon-mes-",
+      "url": "https://github.com/techmefr/Donjon-des-phon-mes-",
+      "description": "",
+      "language": "",
+      "pushedAt": "2026-08-16T22:32:37Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "none",
+        "since": null
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [
+        "no_ci"
+      ],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "test-casebook",
+      "url": "https://github.com/techmefr/test-casebook",
+      "description": "Exhaustive, data-test-driven testing methodology for frontend/DOM stacks (Nuxt, React, Vue, Svelte, Astro, Laravel/Livewire) — with an AI-agent playbook to apply it",
+      "language": "JavaScript",
+      "pushedAt": "2026-08-13T14:45:26Z",
+      "archived": false,
+      "stars": 1,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-08-13T14:45:26Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "test-casebook-back-js",
+      "url": "https://github.com/techmefr/test-casebook-back-js",
+      "description": "AI-agent playbook for exhaustive, persona-matrix-driven Node/TypeScript backend test suites (NestJS, AdonisJS, Express, tRPC, GraphQL, Fastify, Hapi, Koa)",
+      "language": "JavaScript",
+      "pushedAt": "2026-08-13T13:59:41Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "none",
+        "since": null
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [
+        "no_ci"
+      ],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "test-casebook-back-php",
+      "url": "https://github.com/techmefr/test-casebook-back-php",
+      "description": "AI-agent playbook for exhaustive, persona-matrix-driven PHP backend test suites (Laravel, Symfony, Slim, Mezzio, CodeIgniter 4)",
+      "language": "PHP",
+      "pushedAt": "2026-08-13T13:59:37Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "none",
+        "since": null
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [
+        "no_ci"
+      ],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "v0-adaptive-table",
+      "url": "https://github.com/techmefr/v0-adaptive-table",
+      "description": "Material-style responsive adapter for @vuetify/v0 data tables",
+      "language": "TypeScript",
+      "pushedAt": "2026-08-11T09:37:06Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-08-11T09:37:09Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "pulse",
+      "url": "https://github.com/techmefr/pulse",
+      "description": "Team and project activity dashboard — project health, objectives, absences, deliveries, DevOps needs, revenue and contracts.",
+      "language": "TypeScript",
+      "pushedAt": "2026-08-04T12:02:06Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-08-04T12:02:08Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "worktree-manager",
+      "url": "https://github.com/techmefr/worktree-manager",
+      "description": "",
+      "language": "Shell",
+      "pushedAt": "2026-07-31T08:33:44Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "none",
+        "since": null
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [
+        "no_ci"
+      ],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "nuxt-essentials-tech",
+      "url": "https://github.com/techmefr/nuxt-essentials-tech",
+      "description": "Essential utilities and composables for Nuxt 3 and Nuxt 4 applications",
+      "language": "TypeScript",
+      "pushedAt": "2026-02-18T21:53:31Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "none",
+        "since": null
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "rebuild",
+      "reasons": [
+        "idle_stale",
+        "no_ci"
+      ],
+      "verdict": "rebuild",
+      "note": ""
+    },
+    {
+      "name": "docker-cmd-guide",
+      "url": "https://github.com/techmefr/docker-cmd-guide",
+      "description": "Command Guide for Docker",
+      "language": "",
+      "pushedAt": "2026-02-12T11:44:01Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "none",
+        "since": null
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "rebuild",
+      "reasons": [
+        "idle_stale",
+        "no_ci"
+      ],
+      "verdict": "rebuild",
+      "note": ""
+    }
+  ]
+}
