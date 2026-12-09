@@ -1,7 +1,65 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-09T18:41:16.191Z",
+  "generatedAt": "2026-12-09T22:59:29.012Z",
   "repos": [
+    {
+      "name": "maki-story",
+      "url": "https://github.com/techmefr/maki-story",
+      "description": "Maki Story: paper books read aloud by the people you love. Family audio books app where each voice has its own color. Nuxt 4 + Capacitor.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-09T22:59:11Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 10,
+      "pages": false,
+      "ci": {
+        "state": "failure",
+        "since": "2026-10-19T14:14:36Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "ci_red"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-09T18:42:22Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "failure",
+        "since": "2026-12-09T18:42:24Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "ci_red"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
     {
       "name": "HeryJs",
       "url": "https://github.com/techmefr/HeryJs",
@@ -14,7 +72,7 @@
       "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-09T18:15:12Z"
+        "since": "2026-12-09T18:41:00Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -129,33 +187,6 @@
       "dependabotPrs": 0,
       "alerts": {
         "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-09T17:11:34Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-09T17:11:37Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
         "critical": 0,
         "high": 0,
         "medium": 0,
@@ -326,35 +357,6 @@
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "maki-story",
-      "url": "https://github.com/techmefr/maki-story",
-      "description": "Maki Story: paper books read aloud by the people you love. Family audio books app where each voice has its own color. Nuxt 4 + Capacitor.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-08T15:10:42Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 10,
-      "pages": false,
-      "ci": {
-        "state": "failure",
-        "since": "2026-10-19T14:14:36Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "ci_red"
-      ],
-      "verdict": "maintain",
       "note": ""
     },
     {
