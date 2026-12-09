@@ -1,20 +1,47 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-09T14:19:17.707Z",
+  "generatedAt": "2026-12-09T17:10:22.229Z",
   "repos": [
     {
-      "name": "HeryJs",
-      "url": "https://github.com/techmefr/HeryJs",
-      "description": "The batteries-included framework for NestJS: generate secured, multi-tenant resources from a blueprint, then own every line. Auth, RBAC, Postgres RLS, jobs, real time, vector search, OpenAPI.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-09T14:19:05Z",
+      "name": "techmefr",
+      "url": "https://github.com/techmefr/techmefr",
+      "description": "",
+      "language": "",
+      "pushedAt": "2026-12-09T15:38:41Z",
       "archived": false,
-      "stars": 1,
-      "openIssues": 1,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-09T15:38:19Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "charpente",
+      "url": "https://github.com/techmefr/charpente",
+      "description": "Pure CSS skeleton loaders: no runtime JS, 35 themes, motions and timing in one config, dark mode and seasonal themes by date.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-09T14:54:44Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 2,
       "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-09T10:05:59Z"
+        "since": "2026-12-09T14:54:45Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -22,13 +49,67 @@
         "critical": 0,
         "high": 0,
         "medium": 1,
-        "low": 1
+        "low": 0
       },
       "suggested": "maintain",
       "reasons": [
         "alerts_open"
       ],
       "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "HeryJs",
+      "url": "https://github.com/techmefr/HeryJs",
+      "description": "The batteries-included framework for NestJS: generate secured, multi-tenant resources from a blueprint, then own every line. Auth, RBAC, Postgres RLS, jobs, real time, vector search, OpenAPI.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-09T14:54:25Z",
+      "archived": false,
+      "stars": 1,
+      "openIssues": 1,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-09T14:54:27Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-09T14:20:31Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-09T14:20:33Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
       "note": ""
     },
     {
@@ -75,33 +156,6 @@
       "dependabotPrs": 0,
       "alerts": {
         "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-09T13:39:22Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-09T12:54:38Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
         "critical": 0,
         "high": 0,
         "medium": 0,
@@ -191,35 +245,6 @@
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "charpente",
-      "url": "https://github.com/techmefr/charpente",
-      "description": "Pure CSS skeleton loaders: no runtime JS, 35 themes, motions and timing in one config, dark mode and seasonal themes by date.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-09T09:40:05Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 2,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-09T09:40:07Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 1,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_open"
-      ],
-      "verdict": "maintain",
       "note": ""
     },
     {
@@ -322,33 +347,6 @@
       "dependabotPrs": 0,
       "alerts": {
         "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "techmefr",
-      "url": "https://github.com/techmefr/techmefr",
-      "description": "",
-      "language": "",
-      "pushedAt": "2026-12-08T13:44:53Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": false,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-08T13:44:33Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
         "critical": 0,
         "high": 0,
         "medium": 0,
