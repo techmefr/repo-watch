@@ -1,24 +1,51 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-09T22:59:29.012Z",
+  "generatedAt": "2026-12-10T12:46:45.842Z",
   "repos": [
     {
-      "name": "maki-story",
-      "url": "https://github.com/techmefr/maki-story",
-      "description": "Maki Story: paper books read aloud by the people you love. Family audio books app where each voice has its own color. Nuxt 4 + Capacitor.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-09T22:59:11Z",
+      "name": "kodilo",
+      "url": "https://github.com/techmefr/kodilo",
+      "description": "A collection of open-source developer tools that run entirely in your browser: no sign-up, no account, no tracking.",
+      "language": "Astro",
+      "pushedAt": "2026-12-10T11:14:02Z",
       "archived": false,
       "stars": 0,
-      "openIssues": 10,
+      "openIssues": 6,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-08T15:00:59Z"
+      },
+      "dependabotPrs": 1,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "kronofable",
+      "url": "https://github.com/techmefr/kronofable",
+      "description": "Open-source AI-powered RPG and cinematic storytelling platform",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-10T10:23:10Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
       "pages": false,
       "ci": {
         "state": "failure",
-        "since": "2026-10-19T14:14:36Z"
+        "since": "2026-12-10T10:23:16Z"
       },
       "dependabotPrs": 0,
       "alerts": {
-        "enabled": true,
+        "enabled": false,
         "critical": 0,
         "high": 0,
         "medium": 0,
@@ -36,14 +63,14 @@
       "url": "https://github.com/techmefr/repo-watch",
       "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
       "language": "JavaScript",
-      "pushedAt": "2026-12-09T18:42:22Z",
+      "pushedAt": "2026-12-09T23:00:38Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
       "pages": true,
       "ci": {
         "state": "failure",
-        "since": "2026-12-09T18:42:24Z"
+        "since": "2026-12-10T07:21:11Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -58,6 +85,33 @@
         "ci_red"
       ],
       "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "maki-story",
+      "url": "https://github.com/techmefr/maki-story",
+      "description": "Maki Story: paper books read aloud by the people you love. Family audio books app where each voice has its own color. Nuxt 4 + Capacitor.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-09T22:59:11Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 10,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-09T22:59:13Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
       "note": ""
     },
     {
@@ -232,8 +286,8 @@
       "pushedAt": "2026-12-09T14:12:10Z",
       "archived": false,
       "stars": 0,
-      "openIssues": 0,
-      "pages": false,
+      "openIssues": 1,
+      "pages": true,
       "ci": {
         "state": "success",
         "since": "2026-12-09T14:12:14Z"
@@ -345,33 +399,6 @@
       "ci": {
         "state": "success",
         "since": "2026-12-08T14:45:27Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "kodilo",
-      "url": "https://github.com/techmefr/kodilo",
-      "description": "A collection of open-source developer tools that run entirely in your browser: no sign-up, no account, no tracking.",
-      "language": "Astro",
-      "pushedAt": "2026-12-08T15:00:57Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 5,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-08T15:00:59Z"
       },
       "dependabotPrs": 0,
       "alerts": {
