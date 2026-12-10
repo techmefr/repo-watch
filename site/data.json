@@ -1,7 +1,61 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-10T12:46:45.842Z",
+  "generatedAt": "2026-12-10T12:52:21.354Z",
   "repos": [
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-10T12:51:29Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-10T12:51:31Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "mentis",
+      "url": "https://github.com/techmefr/mentis",
+      "description": "Harness-neutral skills and blocks for AI coding agents: 458 skills, 55 business blocks, 35 agents, a fresh-context gate where default = failure, spec-kit as the one spec process.",
+      "language": "Python",
+      "pushedAt": "2026-12-10T12:49:46Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 1,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-10T12:49:47Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
     {
       "name": "kodilo",
       "url": "https://github.com/techmefr/kodilo",
@@ -42,35 +96,6 @@
       "ci": {
         "state": "failure",
         "since": "2026-12-10T10:23:16Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "ci_red"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-09T23:00:38Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "failure",
-        "since": "2026-12-10T07:21:11Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -453,33 +478,6 @@
       "ci": {
         "state": "success",
         "since": "2026-11-30T16:38:50Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "mentis",
-      "url": "https://github.com/techmefr/mentis",
-      "description": "Harness-neutral skills and blocks for AI coding agents: 458 skills, 55 business blocks, 35 agents, a fresh-context gate where default = failure, spec-kit as the one spec process.",
-      "language": "Python",
-      "pushedAt": "2026-11-30T14:53:44Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 1,
-      "pages": false,
-      "ci": {
-        "state": "success",
-        "since": "2026-11-19T15:31:21Z"
       },
       "dependabotPrs": 0,
       "alerts": {
