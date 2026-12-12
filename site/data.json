@@ -1,20 +1,20 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-11T08:53:43.061Z",
+  "generatedAt": "2026-12-12T09:10:42.411Z",
   "repos": [
     {
-      "name": "portfolio",
-      "url": "https://github.com/techmefr/portfolio",
+      "name": "techmefr",
+      "url": "https://github.com/techmefr/techmefr",
       "description": "",
-      "language": "Astro",
-      "pushedAt": "2026-12-11T08:52:15Z",
+      "language": "",
+      "pushedAt": "2026-12-11T18:46:43Z",
       "archived": false,
       "stars": 0,
-      "openIssues": 2,
-      "pages": true,
+      "openIssues": 0,
+      "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-10T14:38:10Z"
+        "since": "2026-12-11T18:46:27Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -34,14 +34,14 @@
       "url": "https://github.com/techmefr/kronofable",
       "description": "Open-source AI-powered RPG and cinematic storytelling platform",
       "language": "TypeScript",
-      "pushedAt": "2026-12-10T20:20:46Z",
+      "pushedAt": "2026-12-11T10:54:55Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
       "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-10T20:20:49Z"
+        "since": "2026-12-11T10:54:58Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -57,18 +57,45 @@
       "note": ""
     },
     {
-      "name": "techmefr",
-      "url": "https://github.com/techmefr/techmefr",
-      "description": "",
-      "language": "",
-      "pushedAt": "2026-12-10T17:23:17Z",
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-11T08:54:26Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
-      "pages": false,
+      "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-10T17:22:59Z"
+        "since": "2026-12-11T08:54:28Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "portfolio",
+      "url": "https://github.com/techmefr/portfolio",
+      "description": "",
+      "language": "Astro",
+      "pushedAt": "2026-12-11T08:52:15Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 2,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-10T14:38:10Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -100,33 +127,6 @@
       "dependabotPrs": 0,
       "alerts": {
         "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-10T12:53:19Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-10T12:53:21Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
         "critical": 0,
         "high": 0,
         "medium": 0,
