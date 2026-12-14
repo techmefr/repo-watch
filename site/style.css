@@ -105,6 +105,18 @@ main {
   padding-top: 40px;
 }
 
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  flex: none;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
 h1 {
   margin: 0;
   font-size: clamp(2rem, 4vw, 2.75rem);
