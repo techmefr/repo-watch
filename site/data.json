@@ -1,47 +1,20 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-16T08:21:54.786Z",
+  "generatedAt": "2026-12-16T23:45:09.103Z",
   "repos": [
     {
-      "name": "charpente",
-      "url": "https://github.com/techmefr/charpente",
-      "description": "Pure CSS skeleton loaders: no runtime JS, 35 themes, motions and timing in one config, dark mode and seasonal themes by date.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-16T03:26:18Z",
+      "name": "portfolio",
+      "url": "https://github.com/techmefr/portfolio",
+      "description": "",
+      "language": "Astro",
+      "pushedAt": "2026-12-16T21:47:17Z",
       "archived": false,
       "stars": 0,
       "openIssues": 1,
       "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-15T14:39:39Z"
-      },
-      "dependabotPrs": 1,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "portfolio",
-      "url": "https://github.com/techmefr/portfolio",
-      "description": "",
-      "language": "Astro",
-      "pushedAt": "2026-12-15T23:44:23Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 2,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-15T23:42:55Z"
+        "since": "2026-12-16T21:47:21Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -57,18 +30,130 @@
       "note": ""
     },
     {
+      "name": "nuxt-essentials-tech",
+      "url": "https://github.com/techmefr/nuxt-essentials-tech",
+      "description": "Essential utilities and composables for Nuxt 3 and Nuxt 4 applications",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-16T14:31:32Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 2,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-16T14:29:36Z"
+      },
+      "dependabotPrs": 2,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "docker-cmd-guide",
+      "url": "https://github.com/techmefr/docker-cmd-guide",
+      "description": "Command Guide for Docker",
+      "language": "",
+      "pushedAt": "2026-12-16T14:25:21Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "none",
+        "since": null
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [
+        "no_ci"
+      ],
+      "verdict": "active",
+      "note": ""
+    },
+    {
       "name": "techmefr",
       "url": "https://github.com/techmefr/techmefr",
       "description": "",
       "language": "",
-      "pushedAt": "2026-12-15T22:18:10Z",
+      "pushedAt": "2026-12-16T13:47:38Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
       "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-15T22:17:52Z"
+        "since": "2026-12-16T13:47:24Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "charpente",
+      "url": "https://github.com/techmefr/charpente",
+      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-16T10:19:45Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 1,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-16T10:19:47Z"
+      },
+      "dependabotPrs": 1,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 3,
+        "low": 0
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_open"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-16T08:22:37Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-16T08:22:38Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -262,33 +347,6 @@
       "dependabotPrs": 0,
       "alerts": {
         "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-15T13:43:19Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-15T13:42:28Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
         "critical": 0,
         "high": 0,
         "medium": 0,
@@ -795,66 +853,6 @@
         "no_ci"
       ],
       "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "nuxt-essentials-tech",
-      "url": "https://github.com/techmefr/nuxt-essentials-tech",
-      "description": "Essential utilities and composables for Nuxt 3 and Nuxt 4 applications",
-      "language": "TypeScript",
-      "pushedAt": "2026-02-18T21:53:31Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": false,
-      "ci": {
-        "state": "none",
-        "since": null
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "rebuild",
-      "reasons": [
-        "idle_stale",
-        "no_ci"
-      ],
-      "verdict": "rebuild",
-      "note": ""
-    },
-    {
-      "name": "docker-cmd-guide",
-      "url": "https://github.com/techmefr/docker-cmd-guide",
-      "description": "Command Guide for Docker",
-      "language": "",
-      "pushedAt": "2026-02-12T11:44:01Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": false,
-      "ci": {
-        "state": "none",
-        "since": null
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "rebuild",
-      "reasons": [
-        "idle_stale",
-        "no_ci"
-      ],
-      "verdict": "rebuild",
       "note": ""
     }
   ]
