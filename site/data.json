@@ -1,20 +1,159 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-16T23:45:09.103Z",
+  "generatedAt": "2026-12-17T12:22:19.379Z",
   "repos": [
+    {
+      "name": "kodilo",
+      "url": "https://github.com/techmefr/kodilo",
+      "description": "A collection of open-source developer tools that run entirely in your browser: no sign-up, no account, no tracking.",
+      "language": "Astro",
+      "pushedAt": "2026-12-17T11:14:49Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 7,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-15T15:06:41Z"
+      },
+      "dependabotPrs": 1,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "techmefr",
+      "url": "https://github.com/techmefr/techmefr",
+      "description": "",
+      "language": "",
+      "pushedAt": "2026-12-17T08:59:11Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-17T08:58:54Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
     {
       "name": "portfolio",
       "url": "https://github.com/techmefr/portfolio",
       "description": "",
       "language": "Astro",
-      "pushedAt": "2026-12-16T21:47:17Z",
+      "pushedAt": "2026-12-17T02:51:54Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-17T02:51:58Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "hexgoden",
+      "url": "https://github.com/techmefr/hexgoden",
+      "description": "Zen low-poly pastel god game: shape the weather of a hexagonal planet and watch life evolve on its own. Svelte, Three.js, PWA.",
+      "language": "HTML",
+      "pushedAt": "2026-12-17T02:49:43Z",
       "archived": false,
       "stars": 0,
       "openIssues": 1,
       "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-16T21:47:21Z"
+        "since": "2026-12-09T09:53:28Z"
+      },
+      "dependabotPrs": 1,
+      "alerts": {
+        "enabled": true,
+        "critical": 1,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "charpente",
+      "url": "https://github.com/techmefr/charpente",
+      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-17T02:28:33Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 2,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-16T10:19:47Z"
+      },
+      "dependabotPrs": 2,
+      "alerts": {
+        "enabled": true,
+        "critical": 3,
+        "high": 0,
+        "medium": 3,
+        "low": 0
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-16T23:45:49Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-16T23:45:51Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -86,116 +225,6 @@
       "note": ""
     },
     {
-      "name": "techmefr",
-      "url": "https://github.com/techmefr/techmefr",
-      "description": "",
-      "language": "",
-      "pushedAt": "2026-12-16T13:47:38Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": false,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-16T13:47:24Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "charpente",
-      "url": "https://github.com/techmefr/charpente",
-      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-16T10:19:45Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 1,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-16T10:19:47Z"
-      },
-      "dependabotPrs": 1,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 3,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_open"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-16T08:22:37Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-16T08:22:38Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "kodilo",
-      "url": "https://github.com/techmefr/kodilo",
-      "description": "A collection of open-source developer tools that run entirely in your browser: no sign-up, no account, no tracking.",
-      "language": "Astro",
-      "pushedAt": "2026-12-15T15:10:53Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 6,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-15T15:06:41Z"
-      },
-      "dependabotPrs": 1,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
       "name": "dialectr",
       "url": "https://github.com/techmefr/dialectr",
       "description": "One query, any dialect. Zero-dependency TypeScript query builder compiling to Lomkit, PocketBase and Strapi.",
@@ -212,14 +241,16 @@
       "dependabotPrs": 0,
       "alerts": {
         "enabled": true,
-        "critical": 0,
+        "critical": 1,
         "high": 0,
         "medium": 0,
         "low": 0
       },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
       "note": ""
     },
     {
@@ -266,14 +297,16 @@
       "dependabotPrs": 0,
       "alerts": {
         "enabled": true,
-        "critical": 0,
+        "critical": 1,
         "high": 0,
         "medium": 0,
         "low": 0
       },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
       "note": ""
     },
     {
@@ -534,33 +567,6 @@
       "ci": {
         "state": "success",
         "since": "2026-12-09T17:13:36Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "hexgoden",
-      "url": "https://github.com/techmefr/hexgoden",
-      "description": "Zen low-poly pastel god game: shape the weather of a hexagonal planet and watch life evolve on its own. Svelte, Three.js, PWA.",
-      "language": "HTML",
-      "pushedAt": "2026-12-09T09:53:27Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-09T09:53:28Z"
       },
       "dependabotPrs": 0,
       "alerts": {
