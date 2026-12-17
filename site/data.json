@@ -1,7 +1,92 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-17T12:22:19.379Z",
+  "generatedAt": "2026-12-17T21:46:16.649Z",
   "repos": [
+    {
+      "name": "charpente",
+      "url": "https://github.com/techmefr/charpente",
+      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-17T15:36:40Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 3,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-16T10:19:47Z"
+      },
+      "dependabotPrs": 3,
+      "alerts": {
+        "enabled": true,
+        "critical": 4,
+        "high": 0,
+        "medium": 3,
+        "low": 0
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "forge-ops",
+      "url": "https://github.com/techmefr/forge-ops",
+      "description": "Story-driven board that runs coding agents (Claude Code, Codex) on user stories and refuses to let a story advance without proof: every story has a twin test story, every checkpoint needs an evidence file, steps are enforced server-side, and the last gate is human.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-17T14:54:33Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 5,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-08T14:16:28Z"
+      },
+      "dependabotPrs": 1,
+      "alerts": {
+        "enabled": true,
+        "critical": 1,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-17T12:23:03Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-17T12:23:05Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
     {
       "name": "kodilo",
       "url": "https://github.com/techmefr/kodilo",
@@ -110,62 +195,6 @@
         "alerts_severe"
       ],
       "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "charpente",
-      "url": "https://github.com/techmefr/charpente",
-      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-17T02:28:33Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 2,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-16T10:19:47Z"
-      },
-      "dependabotPrs": 2,
-      "alerts": {
-        "enabled": true,
-        "critical": 3,
-        "high": 0,
-        "medium": 3,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-16T23:45:49Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-16T23:45:51Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
       "note": ""
     },
     {
@@ -567,33 +596,6 @@
       "ci": {
         "state": "success",
         "since": "2026-12-09T17:13:36Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "forge-ops",
-      "url": "https://github.com/techmefr/forge-ops",
-      "description": "Story-driven board that runs coding agents (Claude Code, Codex) on user stories and refuses to let a story advance without proof: every story has a twin test story, every checkpoint needs an evidence file, steps are enforced server-side, and the last gate is human.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-08T14:16:27Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 4,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-08T14:16:28Z"
       },
       "dependabotPrs": 0,
       "alerts": {
