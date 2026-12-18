@@ -1,7 +1,88 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-17T21:46:16.649Z",
+  "generatedAt": "2026-12-18T11:58:23.226Z",
   "repos": [
+    {
+      "name": "techmefr",
+      "url": "https://github.com/techmefr/techmefr",
+      "description": "",
+      "language": "",
+      "pushedAt": "2026-12-18T08:56:59Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-18T08:56:45Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "portfolio",
+      "url": "https://github.com/techmefr/portfolio",
+      "description": "",
+      "language": "Astro",
+      "pushedAt": "2026-12-18T00:49:29Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 1,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-17T02:51:58Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-17T21:47:21Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-17T21:47:23Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
     {
       "name": "charpente",
       "url": "https://github.com/techmefr/charpente",
@@ -61,33 +142,6 @@
       "note": ""
     },
     {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-17T12:23:03Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-17T12:23:05Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
       "name": "kodilo",
       "url": "https://github.com/techmefr/kodilo",
       "description": "A collection of open-source developer tools that run entirely in your browser: no sign-up, no account, no tracking.",
@@ -104,60 +158,6 @@
       "dependabotPrs": 1,
       "alerts": {
         "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "techmefr",
-      "url": "https://github.com/techmefr/techmefr",
-      "description": "",
-      "language": "",
-      "pushedAt": "2026-12-17T08:59:11Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": false,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-17T08:58:54Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "portfolio",
-      "url": "https://github.com/techmefr/portfolio",
-      "description": "",
-      "language": "Astro",
-      "pushedAt": "2026-12-17T02:51:54Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-17T02:51:58Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
         "critical": 0,
         "high": 0,
         "medium": 0,
