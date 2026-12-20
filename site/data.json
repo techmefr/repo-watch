@@ -1,20 +1,20 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-20T11:38:07.208Z",
+  "generatedAt": "2026-12-20T21:04:53.980Z",
   "repos": [
     {
-      "name": "techmefr",
-      "url": "https://github.com/techmefr/techmefr",
-      "description": "",
-      "language": "",
-      "pushedAt": "2026-12-20T08:48:41Z",
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-20T11:39:08Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
-      "pages": false,
+      "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-20T08:48:16Z"
+        "since": "2026-12-20T11:39:09Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -30,18 +30,18 @@
       "note": ""
     },
     {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-19T20:53:09Z",
+      "name": "techmefr",
+      "url": "https://github.com/techmefr/techmefr",
+      "description": "",
+      "language": "",
+      "pushedAt": "2026-12-20T08:48:41Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
-      "pages": true,
+      "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-19T20:53:10Z"
+        "since": "2026-12-20T08:48:16Z"
       },
       "dependabotPrs": 0,
       "alerts": {
