@@ -1,24 +1,24 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-20T21:04:53.980Z",
+  "generatedAt": "2026-12-21T14:13:50.468Z",
   "repos": [
     {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-20T11:39:08Z",
+      "name": "mentis",
+      "url": "https://github.com/techmefr/mentis",
+      "description": "Harness-neutral skills and blocks for AI coding agents: 458 skills, 55 business blocks, 35 agents, a fresh-context gate where default = failure, spec-kit as the one spec process.",
+      "language": "Python",
+      "pushedAt": "2026-12-21T14:12:13Z",
       "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
+      "stars": 1,
+      "openIssues": 2,
+      "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-20T11:39:09Z"
+        "since": "2026-12-10T17:19:41Z"
       },
       "dependabotPrs": 0,
       "alerts": {
-        "enabled": false,
+        "enabled": true,
         "critical": 0,
         "high": 0,
         "medium": 0,
@@ -34,14 +34,70 @@
       "url": "https://github.com/techmefr/techmefr",
       "description": "",
       "language": "",
-      "pushedAt": "2026-12-20T08:48:41Z",
+      "pushedAt": "2026-12-21T09:50:28Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
       "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-20T08:48:16Z"
+        "since": "2026-12-21T09:50:10Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "lumia",
+      "url": "https://github.com/techmefr/lumia",
+      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-21T02:36:21Z",
+      "archived": false,
+      "stars": 4,
+      "openIssues": 10,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-14T13:04:58Z"
+      },
+      "dependabotPrs": 10,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "dependabot_backlog"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-20T21:05:31Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-20T21:05:32Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -122,7 +178,7 @@
       "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-16T10:19:47Z"
+        "since": "2026-12-21T11:54:12Z"
       },
       "dependabotPrs": 3,
       "alerts": {
@@ -459,60 +515,6 @@
       "ci": {
         "state": "success",
         "since": "2026-12-14T13:18:55Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "lumia",
-      "url": "https://github.com/techmefr/lumia",
-      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-14T13:04:57Z",
-      "archived": false,
-      "stars": 4,
-      "openIssues": 2,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-14T13:04:58Z"
-      },
-      "dependabotPrs": 2,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "mentis",
-      "url": "https://github.com/techmefr/mentis",
-      "description": "Harness-neutral skills and blocks for AI coding agents: 458 skills, 55 business blocks, 35 agents, a fresh-context gate where default = failure, spec-kit as the one spec process.",
-      "language": "Python",
-      "pushedAt": "2026-12-10T17:19:21Z",
-      "archived": false,
-      "stars": 1,
-      "openIssues": 1,
-      "pages": false,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-10T17:19:41Z"
       },
       "dependabotPrs": 0,
       "alerts": {
