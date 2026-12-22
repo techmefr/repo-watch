@@ -1,7 +1,118 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-22T13:28:52.928Z",
+  "generatedAt": "2026-12-22T22:43:57.863Z",
   "repos": [
+    {
+      "name": "HeryJs",
+      "url": "https://github.com/techmefr/HeryJs",
+      "description": "The batteries-included framework for NestJS: generate secured, multi-tenant resources from a blueprint, then own every line. Auth, RBAC, Postgres RLS, jobs, real time, vector search, OpenAPI.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-22T16:02:47Z",
+      "archived": false,
+      "stars": 1,
+      "openIssues": 11,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-22T16:02:49Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "mentis",
+      "url": "https://github.com/techmefr/mentis",
+      "description": "Harness-neutral skills and blocks for AI coding agents: 458 skills, 55 business blocks, 35 agents, a fresh-context gate where default = failure, spec-kit as the one spec process.",
+      "language": "Python",
+      "pushedAt": "2026-12-22T14:56:46Z",
+      "archived": false,
+      "stars": 1,
+      "openIssues": 1,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-22T14:56:48Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "charpente",
+      "url": "https://github.com/techmefr/charpente",
+      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-22T14:23:36Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 4,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-21T11:54:12Z"
+      },
+      "dependabotPrs": 4,
+      "alerts": {
+        "enabled": true,
+        "critical": 7,
+        "high": 0,
+        "medium": 3,
+        "low": 0
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe",
+        "dependabot_backlog"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-22T13:29:36Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-22T13:29:37Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
     {
       "name": "techmefr",
       "url": "https://github.com/techmefr/techmefr",
@@ -30,33 +141,6 @@
       "note": ""
     },
     {
-      "name": "mentis",
-      "url": "https://github.com/techmefr/mentis",
-      "description": "Harness-neutral skills and blocks for AI coding agents: 458 skills, 55 business blocks, 35 agents, a fresh-context gate where default = failure, spec-kit as the one spec process.",
-      "language": "Python",
-      "pushedAt": "2026-12-22T09:31:50Z",
-      "archived": false,
-      "stars": 1,
-      "openIssues": 1,
-      "pages": false,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-22T09:31:49Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
       "name": "portfolio",
       "url": "https://github.com/techmefr/portfolio",
       "description": "",
@@ -69,33 +153,6 @@
       "ci": {
         "state": "success",
         "since": "2026-12-17T02:51:58Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-22T00:03:32Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-22T00:03:34Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -165,35 +222,6 @@
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "charpente",
-      "url": "https://github.com/techmefr/charpente",
-      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-17T15:36:40Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 3,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-21T11:54:12Z"
-      },
-      "dependabotPrs": 3,
-      "alerts": {
-        "enabled": true,
-        "critical": 4,
-        "high": 0,
-        "medium": 3,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
       "note": ""
     },
     {
@@ -329,35 +357,6 @@
         "enabled": true,
         "critical": 1,
         "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "HeryJs",
-      "url": "https://github.com/techmefr/HeryJs",
-      "description": "The batteries-included framework for NestJS: generate secured, multi-tenant resources from a blueprint, then own every line. Auth, RBAC, Postgres RLS, jobs, real time, vector search, OpenAPI.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-15T14:56:55Z",
-      "archived": false,
-      "stars": 1,
-      "openIssues": 12,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-15T14:56:57Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 1,
         "medium": 0,
         "low": 0
       },
@@ -607,12 +606,14 @@
         "enabled": true,
         "critical": 0,
         "high": 0,
-        "medium": 0,
+        "medium": 1,
         "low": 0
       },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_open"
+      ],
+      "verdict": "maintain",
       "note": ""
     },
     {
