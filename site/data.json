@@ -1,7 +1,120 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-23T22:34:34.782Z",
+  "generatedAt": "2026-12-24T13:14:21.490Z",
   "repos": [
+    {
+      "name": "kodilo",
+      "url": "https://github.com/techmefr/kodilo",
+      "description": "A collection of open-source developer tools that run entirely in your browser: no sign-up, no account, no tracking.",
+      "language": "Astro",
+      "pushedAt": "2026-12-24T11:15:15Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 8,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-18T13:13:39Z"
+      },
+      "dependabotPrs": 3,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 1,
+        "medium": 2,
+        "low": 0
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "techmefr",
+      "url": "https://github.com/techmefr/techmefr",
+      "description": "",
+      "language": "",
+      "pushedAt": "2026-12-24T09:34:45Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-24T09:34:10Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "charpente",
+      "url": "https://github.com/techmefr/charpente",
+      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-24T05:40:32Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 7,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-21T11:54:12Z"
+      },
+      "dependabotPrs": 7,
+      "alerts": {
+        "enabled": true,
+        "critical": 7,
+        "high": 0,
+        "medium": 7,
+        "low": 0
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe",
+        "dependabot_backlog"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-23T22:35:15Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-23T22:35:16Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
     {
       "name": "lumia",
       "url": "https://github.com/techmefr/lumia",
@@ -22,36 +135,6 @@
         "critical": 0,
         "high": 2,
         "medium": 0,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe",
-        "dependabot_backlog"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "charpente",
-      "url": "https://github.com/techmefr/charpente",
-      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-23T15:18:22Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 6,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-21T11:54:12Z"
-      },
-      "dependabotPrs": 6,
-      "alerts": {
-        "enabled": true,
-        "critical": 7,
-        "high": 0,
-        "medium": 4,
         "low": 0
       },
       "suggested": "maintain",
@@ -89,89 +172,6 @@
         "alerts_severe"
       ],
       "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "kodilo",
-      "url": "https://github.com/techmefr/kodilo",
-      "description": "A collection of open-source developer tools that run entirely in your browser: no sign-up, no account, no tracking.",
-      "language": "Astro",
-      "pushedAt": "2026-12-23T13:30:45Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 8,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-18T13:13:39Z"
-      },
-      "dependabotPrs": 3,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 1,
-        "medium": 1,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-23T13:06:38Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-23T13:06:40Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "techmefr",
-      "url": "https://github.com/techmefr/techmefr",
-      "description": "",
-      "language": "",
-      "pushedAt": "2026-12-23T09:17:11Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": false,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-23T09:16:48Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
       "note": ""
     },
     {
@@ -220,7 +220,7 @@
         "enabled": true,
         "critical": 0,
         "high": 0,
-        "medium": 2,
+        "medium": 3,
         "low": 1
       },
       "suggested": "maintain",
@@ -361,7 +361,7 @@
         "enabled": true,
         "critical": 1,
         "high": 1,
-        "medium": 2,
+        "medium": 4,
         "low": 0
       },
       "suggested": "maintain",
@@ -390,7 +390,7 @@
         "enabled": true,
         "critical": 1,
         "high": 1,
-        "medium": 1,
+        "medium": 2,
         "low": 0
       },
       "suggested": "maintain",
@@ -419,12 +419,14 @@
         "enabled": true,
         "critical": 0,
         "high": 0,
-        "medium": 0,
+        "medium": 1,
         "low": 0
       },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_open"
+      ],
+      "verdict": "maintain",
       "note": ""
     },
     {
@@ -446,12 +448,14 @@
         "enabled": true,
         "critical": 0,
         "high": 0,
-        "medium": 0,
+        "medium": 1,
         "low": 0
       },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_open"
+      ],
+      "verdict": "maintain",
       "note": ""
     },
     {
@@ -473,7 +477,7 @@
         "enabled": true,
         "critical": 0,
         "high": 1,
-        "medium": 1,
+        "medium": 2,
         "low": 0
       },
       "suggested": "maintain",
