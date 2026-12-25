@@ -1,20 +1,47 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-24T22:28:59.805Z",
+  "generatedAt": "2026-12-25T13:03:15.857Z",
   "repos": [
+    {
+      "name": "techmefr",
+      "url": "https://github.com/techmefr/techmefr",
+      "description": "",
+      "language": "",
+      "pushedAt": "2026-12-25T09:37:51Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-25T09:37:32Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
     {
       "name": "repo-watch",
       "url": "https://github.com/techmefr/repo-watch",
       "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
       "language": "JavaScript",
-      "pushedAt": "2026-12-24T13:15:03Z",
+      "pushedAt": "2026-12-24T22:29:45Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
       "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-24T13:15:04Z"
+        "since": "2026-12-24T22:29:47Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -56,33 +83,6 @@
         "alerts_severe"
       ],
       "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "techmefr",
-      "url": "https://github.com/techmefr/techmefr",
-      "description": "",
-      "language": "",
-      "pushedAt": "2026-12-24T09:34:45Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": false,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-24T09:34:10Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
       "note": ""
     },
     {
