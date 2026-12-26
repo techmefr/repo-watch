@@ -1,20 +1,20 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-25T22:28:14.124Z",
+  "generatedAt": "2026-12-26T12:26:17.778Z",
   "repos": [
     {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-25T13:03:56Z",
+      "name": "techmefr",
+      "url": "https://github.com/techmefr/techmefr",
+      "description": "",
+      "language": "",
+      "pushedAt": "2026-12-26T09:11:18Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
-      "pages": true,
+      "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-25T13:03:57Z"
+        "since": "2026-12-26T09:10:50Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -30,18 +30,18 @@
       "note": ""
     },
     {
-      "name": "techmefr",
-      "url": "https://github.com/techmefr/techmefr",
-      "description": "",
-      "language": "",
-      "pushedAt": "2026-12-25T09:37:51Z",
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-25T22:28:52Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
-      "pages": false,
+      "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-25T09:37:32Z"
+        "since": "2026-12-25T22:28:54Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -74,7 +74,7 @@
       "alerts": {
         "enabled": true,
         "critical": 0,
-        "high": 1,
+        "high": 2,
         "medium": 2,
         "low": 0
       },
@@ -103,7 +103,7 @@
       "alerts": {
         "enabled": true,
         "critical": 7,
-        "high": 0,
+        "high": 2,
         "medium": 7,
         "low": 0
       },
@@ -219,13 +219,13 @@
       "alerts": {
         "enabled": true,
         "critical": 0,
-        "high": 0,
+        "high": 1,
         "medium": 3,
         "low": 1
       },
       "suggested": "maintain",
       "reasons": [
-        "alerts_open"
+        "alerts_severe"
       ],
       "verdict": "maintain",
       "note": ""
@@ -360,7 +360,7 @@
       "alerts": {
         "enabled": true,
         "critical": 1,
-        "high": 1,
+        "high": 3,
         "medium": 4,
         "low": 0
       },
@@ -418,13 +418,13 @@
       "alerts": {
         "enabled": true,
         "critical": 0,
-        "high": 0,
+        "high": 1,
         "medium": 1,
         "low": 0
       },
       "suggested": "maintain",
       "reasons": [
-        "alerts_open"
+        "alerts_severe"
       ],
       "verdict": "maintain",
       "note": ""
