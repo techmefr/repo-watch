@@ -1,20 +1,20 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-27T21:52:37.891Z",
+  "generatedAt": "2026-12-28T15:34:42.193Z",
   "repos": [
     {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-27T12:40:46Z",
+      "name": "techmefr",
+      "url": "https://github.com/techmefr/techmefr",
+      "description": "",
+      "language": "",
+      "pushedAt": "2026-12-28T10:30:29Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
-      "pages": true,
+      "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-27T12:40:48Z"
+        "since": "2026-12-28T10:30:04Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -30,18 +30,48 @@
       "note": ""
     },
     {
-      "name": "techmefr",
-      "url": "https://github.com/techmefr/techmefr",
-      "description": "",
-      "language": "",
-      "pushedAt": "2026-12-27T09:34:24Z",
+      "name": "lumia",
+      "url": "https://github.com/techmefr/lumia",
+      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-28T02:35:25Z",
+      "archived": false,
+      "stars": 4,
+      "openIssues": 12,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-14T13:04:58Z"
+      },
+      "dependabotPrs": 12,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 2,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe",
+        "dependabot_backlog"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-27T21:53:19Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
-      "pages": false,
+      "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-27T09:34:04Z"
+        "since": "2026-12-27T21:53:21Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -97,7 +127,7 @@
       "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-21T11:54:12Z"
+        "since": "2026-12-28T13:15:09Z"
       },
       "dependabotPrs": 7,
       "alerts": {
@@ -105,36 +135,6 @@
         "critical": 7,
         "high": 2,
         "medium": 7,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe",
-        "dependabot_backlog"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "lumia",
-      "url": "https://github.com/techmefr/lumia",
-      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-23T17:13:59Z",
-      "archived": false,
-      "stars": 4,
-      "openIssues": 12,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-14T13:04:58Z"
-      },
-      "dependabotPrs": 12,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 2,
-        "medium": 0,
         "low": 0
       },
       "suggested": "maintain",
