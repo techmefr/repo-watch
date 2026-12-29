@@ -1,16 +1,136 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-29T14:32:58.430Z",
+  "generatedAt": "2026-12-29T23:05:14.270Z",
   "repos": [
+    {
+      "name": "kodilo",
+      "url": "https://github.com/techmefr/kodilo",
+      "description": "A collection of open-source developer tools that run entirely in your browser: no sign-up, no account, no tracking.",
+      "language": "Astro",
+      "pushedAt": "2026-12-29T20:22:00Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 7,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T11:48:04Z"
+      },
+      "dependabotPrs": 2,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 1,
+        "medium": 0,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "maki-story",
+      "url": "https://github.com/techmefr/maki-story",
+      "description": "Maki Story: paper books read aloud by the people you love. Family audio books app where each voice has its own color. Nuxt 4 + Capacitor.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T20:16:37Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 11,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T12:41:42Z"
+      },
+      "dependabotPrs": 1,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 2,
+        "medium": 0,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "lumia",
+      "url": "https://github.com/techmefr/lumia",
+      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T20:16:29Z",
+      "archived": false,
+      "stars": 4,
+      "openIssues": 1,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T13:21:58Z"
+      },
+      "dependabotPrs": 1,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 2,
+        "medium": 0,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "charpente",
+      "url": "https://github.com/techmefr/charpente",
+      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T20:12:20Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 2,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T11:38:05Z"
+      },
+      "dependabotPrs": 2,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 2,
+        "medium": 0,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
     {
       "name": "nidril",
       "url": "https://github.com/techmefr/nidril",
       "description": "",
       "language": "Rust",
-      "pushedAt": "2026-12-29T14:32:05Z",
+      "pushedAt": "2026-12-29T19:02:55Z",
       "archived": false,
       "stars": 0,
-      "openIssues": 1,
+      "openIssues": 17,
       "pages": false,
       "ci": {
         "state": "success",
@@ -31,78 +151,22 @@
       "note": ""
     },
     {
-      "name": "maki-story",
-      "url": "https://github.com/techmefr/maki-story",
-      "description": "Maki Story: paper books read aloud by the people you love. Family audio books app where each voice has its own color. Nuxt 4 + Capacitor.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-29T14:14:25Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 10,
-      "pages": false,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-29T12:41:42Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "accepted": [],
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
       "name": "repo-watch",
       "url": "https://github.com/techmefr/repo-watch",
       "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
       "language": "JavaScript",
-      "pushedAt": "2026-12-29T13:36:55Z",
+      "pushedAt": "2026-12-29T14:33:54Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
       "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-29T13:36:57Z"
+        "since": "2026-12-29T14:33:56Z"
       },
       "dependabotPrs": 0,
       "alerts": {
         "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "accepted": [],
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "lumia",
-      "url": "https://github.com/techmefr/lumia",
-      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-29T13:24:11Z",
-      "archived": false,
-      "stars": 4,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-29T13:21:58Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
         "critical": 0,
         "high": 0,
         "medium": 0,
@@ -188,14 +252,16 @@
       "alerts": {
         "enabled": true,
         "critical": 0,
-        "high": 0,
+        "high": 2,
         "medium": 0,
         "low": 0
       },
       "accepted": [],
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
       "note": ""
     },
     {
@@ -213,34 +279,6 @@
         "since": "2026-12-29T12:25:45Z"
       },
       "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "accepted": [],
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "kodilo",
-      "url": "https://github.com/techmefr/kodilo",
-      "description": "A collection of open-source developer tools that run entirely in your browser: no sign-up, no account, no tracking.",
-      "language": "Astro",
-      "pushedAt": "2026-12-29T11:53:07Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 6,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-29T11:48:04Z"
-      },
-      "dependabotPrs": 1,
       "alerts": {
         "enabled": true,
         "critical": 0,
@@ -328,42 +366,16 @@
       "alerts": {
         "enabled": true,
         "critical": 0,
-        "high": 0,
+        "high": 2,
         "medium": 0,
         "low": 0
       },
       "accepted": [],
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "charpente",
-      "url": "https://github.com/techmefr/charpente",
-      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-29T11:44:23Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 1,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-29T11:38:05Z"
-      },
-      "dependabotPrs": 1,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "accepted": [],
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
       "note": ""
     },
     {
@@ -612,14 +624,16 @@
       "alerts": {
         "enabled": true,
         "critical": 0,
-        "high": 0,
+        "high": 1,
         "medium": 0,
         "low": 0
       },
       "accepted": [],
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
       "note": ""
     },
     {
