@@ -6,10 +6,9 @@ const messages = {
     title: 'Repo Watch',
     skip: 'Aller au tableau',
     language: 'Langue',
-    summary: 'Synthèse',
     search: 'Rechercher',
     filters: 'Filtres',
-    verdictFilter: 'Verdict',
+    verdictFilter: 'Filtrer par verdict',
     all: 'Tous',
     caption: 'Dépôts publics et leur état de santé',
     empty: 'Aucun dépôt ne correspond.',
@@ -47,10 +46,9 @@ const messages = {
     title: 'Repo Watch',
     skip: 'Skip to the table',
     language: 'Language',
-    summary: 'Summary',
     search: 'Search',
     filters: 'Filters',
-    verdictFilter: 'Verdict',
+    verdictFilter: 'Filter by verdict',
     all: 'All',
     caption: 'Public repositories and their health',
     empty: 'No repository matches.',
@@ -182,28 +180,30 @@ const renderStatic = () => {
   )
 }
 
-const renderCards = () => {
-  const cards = VERDICTS.map((verdict) => {
-    const count = state.data.repos.filter((repo) => repo.verdict === verdict).length
-    return element('li', { className: `card v-${verdict}` }, element('strong', { textContent: String(count) }), t(`verdicts.${verdict}`))
+const selectVerdict = (verdict) => {
+  state.verdict = verdict
+  document.querySelectorAll('#cards button').forEach((button) => {
+    button.setAttribute('aria-pressed', String(button.dataset.verdict === verdict))
   })
-  document.getElementById('cards').replaceChildren(...cards)
+  renderRows()
 }
 
-const renderChips = () => {
-  const title = document.getElementById('chips-title')
-  const chips = ['all', ...VERDICTS].map((verdict) => {
-    const label = verdict === 'all' ? t('all') : t(`verdicts.${verdict}`)
-    const chip = element('button', { type: 'button', className: 'chip', textContent: label })
-    chip.setAttribute('aria-pressed', String(state.verdict === verdict))
-    chip.addEventListener('click', () => {
-      state.verdict = verdict
-      renderChips()
-      renderRows()
-    })
-    return chip
+const renderCards = () => {
+  const cards = ['all', ...VERDICTS].map((verdict) => {
+    const all = verdict === 'all'
+    const count = state.data.repos.filter((repo) => all || repo.verdict === verdict).length
+    const card = element(
+      'button',
+      { type: 'button', className: `card v-${verdict}` },
+      element('strong', { textContent: String(count) }),
+      all ? t('all') : t(`verdicts.${verdict}`),
+    )
+    card.dataset.verdict = verdict
+    card.setAttribute('aria-pressed', String(state.verdict === verdict))
+    card.addEventListener('click', () => selectVerdict(verdict))
+    return element('li', {}, card)
   })
-  document.getElementById('chips').replaceChildren(title, ...chips)
+  document.getElementById('cards').replaceChildren(...cards)
 }
 
 const renderHead = () => {
@@ -260,7 +260,6 @@ const renderRows = () => {
 const renderAll = () => {
   renderStatic()
   renderCards()
-  renderChips()
   renderHead()
   renderRows()
 }

@@ -169,21 +169,27 @@ input[type='search'] {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
   gap: 14px;
+}
+
+.cards li {
+  display: grid;
 }
 
 .card {
   position: relative;
   overflow: hidden;
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 18px 20px;
   box-shadow: var(--shadow);
-  color: var(--muted);
-  font-weight: 600;
-  transition: transform 0.15s ease;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
 }
 
 .card::before {
@@ -199,6 +205,16 @@ input[type='search'] {
   transform: translateY(-2px);
 }
 
+.card[aria-pressed='true'] {
+  background: color-mix(in srgb, currentColor 14%, var(--surface));
+  border-color: currentColor;
+  box-shadow: inset 0 0 0 2px currentColor, var(--shadow);
+}
+
+.card[aria-pressed='true']::before {
+  height: 8px;
+}
+
 .card strong {
   display: block;
   font-size: 2.5rem;
@@ -212,36 +228,6 @@ input[type='search'] {
   align-items: flex-end;
   flex-wrap: wrap;
   margin: 28px 0 16px;
-}
-
-.chips {
-  display: flex;
-  gap: 8px;
-  flex-wrap: wrap;
-  align-items: center;
-}
-
-.chip {
-  font: inherit;
-  font-weight: 600;
-  color: var(--text);
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  padding: 8px 16px;
-  min-height: 44px;
-  cursor: pointer;
-  transition: background 0.15s ease, transform 0.15s ease;
-}
-
-.chip:hover {
-  background: var(--surface-2);
-}
-
-.chip[aria-pressed='true'] {
-  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 60%, var(--accent-2)));
-  border-color: transparent;
-  color: var(--on-accent);
 }
 
 .table-wrap {
@@ -349,6 +335,10 @@ td a:hover {
   background: currentColor;
 }
 
+.v-all {
+  color: var(--accent);
+}
+
 .v-active {
   color: var(--active);
 }
@@ -417,6 +407,12 @@ td a:hover {
 
 .legend strong {
   color: var(--text);
+}
+
+@media (max-width: 480px) {
+  .cards li:first-child {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (max-width: 920px) {
