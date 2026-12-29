@@ -6,7 +6,7 @@ Published with GitHub Pages at <https://techmefr.github.io/repo-watch/>.
 
 ## What is public
 
-Only public repositories appear. Security alerts are shown as counts per severity, never with package or advisory names. Private repositories are never read into `site/data.json`.
+Only public repositories appear. Open security alerts are shown as counts per severity, never with package or advisory names. Dismissed (accepted) alerts are listed with their severity and advisory identifier so they can be followed; dismissal comments are never published, and alerts dismissed as inaccurate are ignored. Private repositories are never read into `site/data.json`.
 
 ## Refresh the data
 
@@ -26,7 +26,8 @@ Pushing `site/**` redeploys the page.
 | Verdict  | Rule                                                                  |
 | -------- | --------------------------------------------------------------------- |
 | active   | Recent commit, CI green or missing, no alert                          |
-| maintain | CI red, security alerts or more than 3 pending Dependabot PRs         |
+| maintain | CI red, security alerts, more than 3 pending Dependabot PRs, or a fix released for an accepted alert |
+| watch    | Nothing else to do, but a dismissed alert has no fix yet              |
 | rebuild  | No commit for 6 months and CI red or missing                          |
 | dormant  | No commit for 6 months but CI green                                   |
 | archive  | Already archived, or no commit for a year                             |

@@ -1,4 +1,4 @@
-const VERDICTS = ['active', 'maintain', 'rebuild', 'dormant', 'archive']
+const VERDICTS = ['active', 'watch', 'maintain', 'rebuild', 'dormant', 'archive']
 const DAY = 86_400_000
 
 const messages = {
@@ -16,16 +16,18 @@ const messages = {
     legendTitle: 'Comment le verdict est calculé',
     generated: 'Données du {date}, {count} dépôts publics',
     columns: { name: 'Dépôt', verdict: 'Verdict', pushedAt: 'Dernier commit', ci: 'CI', dependabotPrs: 'PR Dependabot', alerts: 'Alertes' },
-    verdicts: { active: 'Actif', maintain: 'À entretenir', rebuild: 'À refaire', dormant: 'Dormant', archive: 'À archiver' },
+    verdicts: { active: 'Actif', watch: 'À surveiller', maintain: 'À entretenir', rebuild: 'À refaire', dormant: 'Dormant', archive: 'À archiver' },
     legend: {
       active: 'Commit récent, CI verte ou absente, aucune alerte.',
-      maintain: 'CI rouge, alertes de sécurité ou plus de 3 PR Dependabot en attente.',
+      watch: 'Rien à faire pour l’instant, mais une alerte sans correctif a été acceptée.',
+      maintain: 'CI rouge, alertes de sécurité, plus de 3 PR Dependabot en attente, ou correctif sorti pour une alerte acceptée.',
       rebuild: 'Aucun commit depuis 6 mois et CI rouge ou absente.',
       dormant: 'Aucun commit depuis 6 mois mais CI verte, rien d’urgent.',
       archive: 'Déjà archivé, ou aucun commit depuis un an.',
     },
     ci: { success: 'Verte', failure: 'Rouge depuis {days} j', none: 'Aucune' },
     alerts: { disabled: 'Désactivées', none: 'Aucune' },
+    accepted: { title: 'Acceptées', none: 'sans correctif', fixed: 'corrigé en {version}' },
     severity: { critical: 'critique', high: 'haute', medium: 'moyenne', low: 'basse' },
     ago: { today: 'aujourd’hui', days: 'il y a {days} j', months: 'il y a {months} mois', years: 'il y a {years} an(s)' },
     reasons: {
@@ -37,6 +39,8 @@ const messages = {
       alerts_severe: 'Alerte haute ou critique',
       alerts_open: 'Alerte de sécurité ouverte',
       dependabot_backlog: 'PR Dependabot en retard',
+      accepted_fix: 'Correctif disponible pour une alerte acceptée',
+      alerts_accepted: 'Alerte acceptée sans correctif',
     },
   },
   en: {
@@ -53,16 +57,18 @@ const messages = {
     legendTitle: 'How the verdict is computed',
     generated: 'Data from {date}, {count} public repositories',
     columns: { name: 'Repository', verdict: 'Verdict', pushedAt: 'Last commit', ci: 'CI', dependabotPrs: 'Dependabot PRs', alerts: 'Alerts' },
-    verdicts: { active: 'Active', maintain: 'Maintain', rebuild: 'Rebuild', dormant: 'Dormant', archive: 'Archive' },
+    verdicts: { active: 'Active', watch: 'Watch', maintain: 'Maintain', rebuild: 'Rebuild', dormant: 'Dormant', archive: 'Archive' },
     legend: {
       active: 'Recent commit, CI green or missing, no alert.',
-      maintain: 'CI red, security alerts or more than 3 pending Dependabot PRs.',
+      watch: 'Nothing to do for now, but an alert without a fix has been accepted.',
+      maintain: 'CI red, security alerts, more than 3 pending Dependabot PRs, or a fix released for an accepted alert.',
       rebuild: 'No commit for 6 months and CI red or missing.',
       dormant: 'No commit for 6 months but CI green, nothing urgent.',
       archive: 'Already archived, or no commit for a year.',
     },
     ci: { success: 'Green', failure: 'Red for {days} d', none: 'None' },
     alerts: { disabled: 'Disabled', none: 'None' },
+    accepted: { title: 'Accepted', none: 'no fix', fixed: 'fixed in {version}' },
     severity: { critical: 'critical', high: 'high', medium: 'medium', low: 'low' },
     ago: { today: 'today', days: '{days} d ago', months: '{months} mo ago', years: '{years} y ago' },
     reasons: {
@@ -74,6 +80,8 @@ const messages = {
       alerts_severe: 'High or critical alert',
       alerts_open: 'Open security alert',
       dependabot_backlog: 'Dependabot backlog',
+      accepted_fix: 'Fix released for an accepted alert',
+      alerts_accepted: 'Accepted alert without a fix',
     },
   },
 }
@@ -114,6 +122,26 @@ const alertsText = (repo) => {
   if (!repo.alerts.enabled) return t('alerts.disabled')
   const parts = ['critical', 'high', 'medium', 'low'].filter((level) => repo.alerts[level] > 0).map((level) => `${repo.alerts[level]} ${t(`severity.${level}`)}`)
   return parts.length === 0 ? t('alerts.none') : parts.join(', ')
+}
+
+const acceptedItem = (alert) => {
+  const link = element('a', { href: `https://github.com/advisories/${alert.id}`, textContent: alert.id, rel: 'noopener' })
+  const fix = alert.fix === null ? t('accepted.none') : t('accepted.fixed', { version: alert.fix })
+  return element('li', {}, `${t(`severity.${alert.severity}`)} `, link, ` (${fix})`)
+}
+
+const alertsCell = (repo) => {
+  const content = element('div', {}, alertsText(repo))
+  const accepted = repo.accepted ?? []
+  if (accepted.length > 0) {
+    content.append(
+      element('span', { className: 'accepted-title', textContent: t('accepted.title') }),
+      element('ul', { className: 'accepted' }, ...accepted.map(acceptedItem)),
+    )
+  }
+  const cell = valueCell('alerts', '')
+  cell.append(content)
+  return cell
 }
 
 const alertWeight = (repo) => repo.alerts.critical * 1000 + repo.alerts.high * 100 + repo.alerts.medium * 10 + repo.alerts.low
@@ -219,7 +247,7 @@ const renderRow = (repo) => {
     valueCell('pushedAt', ago(repo.pushedAt)),
     valueCell('ci', ciText(repo)),
     valueCell('dependabotPrs', String(repo.dependabotPrs)),
-    valueCell('alerts', alertsText(repo)),
+    alertsCell(repo),
   )
 }
 

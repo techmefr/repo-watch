@@ -10,6 +10,7 @@
   --accent-2: #06b6d4;
   --on-accent: #ffffff;
   --active: #15803d;
+  --watch: #0e7490;
   --maintain: #b45309;
   --rebuild: #be123c;
   --dormant: #475569;
@@ -31,6 +32,7 @@
     --accent-2: #22d3ee;
     --on-accent: #0b0d17;
     --active: #4ade80;
+    --watch: #22d3ee;
     --maintain: #fbbf24;
     --rebuild: #fb7185;
     --dormant: #a8b3c7;
@@ -351,6 +353,10 @@ td a:hover {
   color: var(--active);
 }
 
+.v-watch {
+  color: var(--watch);
+}
+
 .v-maintain {
   color: var(--maintain);
 }
@@ -373,6 +379,25 @@ td a:hover {
   color: var(--muted);
   font-size: 0.8125rem;
   font-weight: 400;
+}
+
+.accepted-title {
+  display: block;
+  margin-top: 6px;
+  color: var(--watch);
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.accepted {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.8125rem;
+}
+
+.accepted a {
+  white-space: nowrap;
 }
 
 .empty {
