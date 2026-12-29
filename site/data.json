@@ -1,22 +1,50 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-29T12:43:19.585Z",
+  "generatedAt": "2026-12-29T13:02:40.592Z",
   "repos": [
     {
-      "name": "maki-story",
-      "url": "https://github.com/techmefr/maki-story",
-      "description": "Maki Story: paper books read aloud by the people you love. Family audio books app where each voice has its own color. Nuxt 4 + Capacitor.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-29T12:41:40Z",
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-29T13:01:24Z",
       "archived": false,
       "stars": 0,
-      "openIssues": 11,
-      "pages": false,
+      "openIssues": 0,
+      "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-09T22:59:13Z"
+        "since": "2026-12-29T13:01:25Z"
       },
-      "dependabotPrs": 1,
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "lumia",
+      "url": "https://github.com/techmefr/lumia",
+      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T12:59:20Z",
+      "archived": false,
+      "stars": 4,
+      "openIssues": 7,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T11:38:17Z"
+      },
+      "dependabotPrs": 4,
       "alerts": {
         "enabled": true,
         "critical": 0,
@@ -24,6 +52,37 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
+      "suggested": "maintain",
+      "reasons": [
+        "dependabot_backlog"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "maki-story",
+      "url": "https://github.com/techmefr/maki-story",
+      "description": "Maki Story: paper books read aloud by the people you love. Family audio books app where each voice has its own color. Nuxt 4 + Capacitor.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T12:43:49Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 10,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-09T22:59:13Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -51,6 +110,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -78,6 +138,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -105,6 +166,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -132,6 +194,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -159,6 +222,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -186,6 +250,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -213,6 +278,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -240,6 +306,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -267,38 +334,10 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "lumia",
-      "url": "https://github.com/techmefr/lumia",
-      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-29T11:42:49Z",
-      "archived": false,
-      "stars": 4,
-      "openIssues": 4,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-29T11:38:17Z"
-      },
-      "dependabotPrs": 4,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "dependabot_backlog"
-      ],
-      "verdict": "maintain",
       "note": ""
     },
     {
@@ -323,6 +362,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -350,37 +390,11 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [
         "no_ci"
       ],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-29T10:55:07Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-29T10:55:07Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
       "verdict": "active",
       "note": ""
     },
@@ -406,6 +420,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -433,6 +448,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -460,6 +476,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -487,6 +504,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -514,6 +532,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [
         "no_ci"
@@ -543,6 +562,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -570,6 +590,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -594,14 +615,21 @@
         "enabled": true,
         "critical": 0,
         "high": 0,
-        "medium": 2,
+        "medium": 0,
         "low": 0
       },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_open"
+      "accepted": [
+        {
+          "id": "GHSA-rr9w-vmjp-9cg9",
+          "severity": "medium",
+          "fix": null
+        }
       ],
-      "verdict": "maintain",
+      "suggested": "watch",
+      "reasons": [
+        "alerts_accepted"
+      ],
+      "verdict": "watch",
       "note": ""
     },
     {
@@ -626,6 +654,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -653,6 +682,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [
         "no_ci"
@@ -682,6 +712,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [
         "no_ci"
@@ -711,6 +742,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -738,6 +770,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [
         "no_ci"
@@ -767,6 +800,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [
         "no_ci"
@@ -796,6 +830,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -823,6 +858,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
@@ -850,6 +886,7 @@
         "medium": 0,
         "low": 0
       },
+      "accepted": [],
       "suggested": "active",
       "reasons": [
         "no_ci"
