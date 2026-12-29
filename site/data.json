@@ -1,133 +1,13 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-29T01:28:56.561Z",
+  "generatedAt": "2026-12-29T12:43:19.585Z",
   "repos": [
-    {
-      "name": "lumia",
-      "url": "https://github.com/techmefr/lumia",
-      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-29T00:26:48Z",
-      "archived": false,
-      "stars": 4,
-      "openIssues": 13,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-14T13:04:58Z"
-      },
-      "dependabotPrs": 13,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 2,
-        "medium": 1,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe",
-        "dependabot_backlog"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "forge-ops",
-      "url": "https://github.com/techmefr/forge-ops",
-      "description": "Story-driven board that runs coding agents (Claude Code, Codex) on user stories and refuses to let a story advance without proof: every story has a twin test story, every checkpoint needs an evidence file, steps are enforced server-side, and the last gate is human.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-28T20:53:52Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 8,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-08T14:16:28Z"
-      },
-      "dependabotPrs": 4,
-      "alerts": {
-        "enabled": true,
-        "critical": 1,
-        "high": 0,
-        "medium": 2,
-        "low": 1
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe",
-        "dependabot_backlog"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "dektivo",
-      "url": "https://github.com/techmefr/dektivo",
-      "description": "",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-28T19:42:11Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 1,
-      "pages": false,
-      "ci": {
-        "state": "none",
-        "since": null
-      },
-      "dependabotPrs": 1,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 1,
-        "medium": 0,
-        "low": 2
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "no_ci",
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "charpente",
-      "url": "https://github.com/techmefr/charpente",
-      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-28T19:42:10Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 8,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-28T13:15:09Z"
-      },
-      "dependabotPrs": 8,
-      "alerts": {
-        "enabled": true,
-        "critical": 7,
-        "high": 3,
-        "medium": 7,
-        "low": 2
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe",
-        "dependabot_backlog"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
     {
       "name": "maki-story",
       "url": "https://github.com/techmefr/maki-story",
       "description": "Maki Story: paper books read aloud by the people you love. Family audio books app where each voice has its own color. Nuxt 4 + Capacitor.",
       "language": "TypeScript",
-      "pushedAt": "2026-12-28T19:38:27Z",
+      "pushedAt": "2026-12-29T12:41:40Z",
       "archived": false,
       "stars": 0,
       "openIssues": 11,
@@ -140,15 +20,341 @@
       "alerts": {
         "enabled": true,
         "critical": 0,
-        "high": 1,
+        "high": 0,
         "medium": 0,
-        "low": 2
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "beepr",
+      "url": "https://github.com/techmefr/beepr",
+      "description": "A tiny, typed event/notify engine — one handler contract, composable adapters, zero framework lock-in.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T12:41:34Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T12:41:35Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "shamock",
+      "url": "https://github.com/techmefr/shamock",
+      "description": "Schema-driven mock/fallback engine — validate fixtures against any Standard Schema, optional MirageJS server.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T12:41:28Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T12:41:29Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "env-attr-cleaner",
+      "url": "https://github.com/techmefr/env-attr-cleaner",
+      "description": "Strips test-only data-test-* attributes from production builds. Zero runtime cost, multi-bundler unplugin.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T12:41:22Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T12:41:23Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "hexgoden",
+      "url": "https://github.com/techmefr/hexgoden",
+      "description": "Zen low-poly pastel god game: shape the weather of a hexagonal planet and watch life evolve on its own. Svelte, Three.js, PWA.",
+      "language": "HTML",
+      "pushedAt": "2026-12-29T12:25:44Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T12:25:45Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "kodilo",
+      "url": "https://github.com/techmefr/kodilo",
+      "description": "A collection of open-source developer tools that run entirely in your browser: no sign-up, no account, no tracking.",
+      "language": "Astro",
+      "pushedAt": "2026-12-29T11:53:07Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 6,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T11:48:04Z"
+      },
+      "dependabotPrs": 1,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "HeryJs",
+      "url": "https://github.com/techmefr/HeryJs",
+      "description": "The batteries-included framework for NestJS: generate secured, multi-tenant resources from a blueprint, then own every line. Auth, RBAC, Postgres RLS, jobs, real time, vector search, OpenAPI.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T11:50:26Z",
+      "archived": false,
+      "stars": 1,
+      "openIssues": 11,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T11:47:57Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "dialectr",
+      "url": "https://github.com/techmefr/dialectr",
+      "description": "One query, any dialect. Zero-dependency TypeScript query builder compiling to Lomkit, PocketBase and Strapi.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T11:48:15Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T11:48:16Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "nexdk",
+      "url": "https://github.com/techmefr/nexdk",
+      "description": "A backend-agnostic frontend SDK: REST, GraphQL and WebSocket through one grammar.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T11:48:09Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 1,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T11:48:11Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "charpente",
+      "url": "https://github.com/techmefr/charpente",
+      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T11:44:23Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 1,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T11:38:05Z"
+      },
+      "dependabotPrs": 1,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "lumia",
+      "url": "https://github.com/techmefr/lumia",
+      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T11:42:49Z",
+      "archived": false,
+      "stars": 4,
+      "openIssues": 4,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T11:38:17Z"
+      },
+      "dependabotPrs": 4,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
       },
       "suggested": "maintain",
       "reasons": [
-        "alerts_severe"
+        "dependabot_backlog"
       ],
       "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "forge-ops",
+      "url": "https://github.com/techmefr/forge-ops",
+      "description": "Story-driven board that runs coding agents (Claude Code, Codex) on user stories and refuses to let a story advance without proof: every story has a twin test story, every checkpoint needs an evidence file, steps are enforced server-side, and the last gate is human.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T11:41:32Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 4,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T11:38:11Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "dektivo",
+      "url": "https://github.com/techmefr/dektivo",
+      "description": "",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T11:40:42Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "none",
+        "since": null
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [
+        "no_ci"
+      ],
+      "verdict": "active",
       "note": ""
     },
     {
@@ -156,14 +362,41 @@
       "url": "https://github.com/techmefr/repo-watch",
       "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
       "language": "JavaScript",
-      "pushedAt": "2026-12-28T15:35:34Z",
+      "pushedAt": "2026-12-29T10:55:07Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
       "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-28T15:35:36Z"
+        "since": "2026-12-29T10:55:07Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "portfolio",
+      "url": "https://github.com/techmefr/portfolio",
+      "description": "",
+      "language": "Astro",
+      "pushedAt": "2026-12-29T10:37:31Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 2,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-17T02:51:58Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -183,14 +416,14 @@
       "url": "https://github.com/techmefr/techmefr",
       "description": "",
       "language": "",
-      "pushedAt": "2026-12-28T10:30:29Z",
+      "pushedAt": "2026-12-29T10:09:53Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
       "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-28T10:30:04Z"
+        "since": "2026-12-29T10:09:29Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -206,32 +439,30 @@
       "note": ""
     },
     {
-      "name": "kodilo",
-      "url": "https://github.com/techmefr/kodilo",
-      "description": "A collection of open-source developer tools that run entirely in your browser: no sign-up, no account, no tracking.",
-      "language": "Astro",
-      "pushedAt": "2026-12-24T11:15:15Z",
+      "name": "mentis",
+      "url": "https://github.com/techmefr/mentis",
+      "description": "Harness-neutral skills and blocks for AI coding agents: 458 skills, 55 business blocks, 35 agents, a fresh-context gate where default = failure, spec-kit as the one spec process.",
+      "language": "Python",
+      "pushedAt": "2026-12-29T08:54:59Z",
       "archived": false,
-      "stars": 0,
-      "openIssues": 8,
-      "pages": true,
+      "stars": 2,
+      "openIssues": 1,
+      "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-18T13:13:39Z"
+        "since": "2026-12-29T08:54:59Z"
       },
-      "dependabotPrs": 3,
+      "dependabotPrs": 0,
       "alerts": {
         "enabled": true,
         "critical": 0,
-        "high": 2,
-        "medium": 2,
+        "high": 0,
+        "medium": 0,
         "low": 0
       },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
       "note": ""
     },
     {
@@ -262,118 +493,6 @@
       "note": ""
     },
     {
-      "name": "HeryJs",
-      "url": "https://github.com/techmefr/HeryJs",
-      "description": "The batteries-included framework for NestJS: generate secured, multi-tenant resources from a blueprint, then own every line. Auth, RBAC, Postgres RLS, jobs, real time, vector search, OpenAPI.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-23T00:54:12Z",
-      "archived": false,
-      "stars": 1,
-      "openIssues": 12,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-22T16:02:49Z"
-      },
-      "dependabotPrs": 1,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 1,
-        "medium": 3,
-        "low": 1
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "mentis",
-      "url": "https://github.com/techmefr/mentis",
-      "description": "Harness-neutral skills and blocks for AI coding agents: 458 skills, 55 business blocks, 35 agents, a fresh-context gate where default = failure, spec-kit as the one spec process.",
-      "language": "Python",
-      "pushedAt": "2026-12-22T14:56:46Z",
-      "archived": false,
-      "stars": 2,
-      "openIssues": 1,
-      "pages": false,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-22T14:56:48Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "portfolio",
-      "url": "https://github.com/techmefr/portfolio",
-      "description": "",
-      "language": "Astro",
-      "pushedAt": "2026-12-22T04:52:52Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 1,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-17T02:51:58Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "hexgoden",
-      "url": "https://github.com/techmefr/hexgoden",
-      "description": "Zen low-poly pastel god game: shape the weather of a hexagonal planet and watch life evolve on its own. Svelte, Three.js, PWA.",
-      "language": "HTML",
-      "pushedAt": "2026-12-17T02:49:43Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 1,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-09T09:53:28Z"
-      },
-      "dependabotPrs": 1,
-      "alerts": {
-        "enabled": true,
-        "critical": 1,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
       "name": "docker-cmd-guide",
       "url": "https://github.com/techmefr/docker-cmd-guide",
       "description": "Command Guide for Docker",
@@ -400,151 +519,6 @@
         "no_ci"
       ],
       "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "dialectr",
-      "url": "https://github.com/techmefr/dialectr",
-      "description": "One query, any dialect. Zero-dependency TypeScript query builder compiling to Lomkit, PocketBase and Strapi.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-15T15:09:36Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-15T15:09:37Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 1,
-        "high": 3,
-        "medium": 4,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "nexdk",
-      "url": "https://github.com/techmefr/nexdk",
-      "description": "A backend-agnostic frontend SDK: REST, GraphQL and WebSocket through one grammar.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-15T14:44:38Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 1,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-15T14:44:40Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 1,
-        "high": 2,
-        "medium": 2,
-        "low": 2
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "env-attr-cleaner",
-      "url": "https://github.com/techmefr/env-attr-cleaner",
-      "description": "Strips test-only data-test-* attributes from production builds. Zero runtime cost, multi-bundler unplugin.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-15T14:39:32Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": false,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-09T10:08:10Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 2,
-        "medium": 1,
-        "low": 2
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "beepr",
-      "url": "https://github.com/techmefr/beepr",
-      "description": "A tiny, typed event/notify engine — one handler contract, composable adapters, zero framework lock-in.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-15T14:39:21Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-15T14:39:23Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 1,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_open"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "shamock",
-      "url": "https://github.com/techmefr/shamock",
-      "description": "Schema-driven mock/fallback engine — validate fixtures against any Standard Schema, optional MirageJS server.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-15T14:39:16Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-15T14:39:17Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 1,
-        "medium": 2,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
       "note": ""
     },
     {
