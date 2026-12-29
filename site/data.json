@@ -1,20 +1,169 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-28T15:34:42.193Z",
+  "generatedAt": "2026-12-29T01:28:56.561Z",
   "repos": [
     {
-      "name": "techmefr",
-      "url": "https://github.com/techmefr/techmefr",
-      "description": "",
-      "language": "",
-      "pushedAt": "2026-12-28T10:30:29Z",
+      "name": "lumia",
+      "url": "https://github.com/techmefr/lumia",
+      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T00:26:48Z",
+      "archived": false,
+      "stars": 4,
+      "openIssues": 13,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-14T13:04:58Z"
+      },
+      "dependabotPrs": 13,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 2,
+        "medium": 1,
+        "low": 0
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe",
+        "dependabot_backlog"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "forge-ops",
+      "url": "https://github.com/techmefr/forge-ops",
+      "description": "Story-driven board that runs coding agents (Claude Code, Codex) on user stories and refuses to let a story advance without proof: every story has a twin test story, every checkpoint needs an evidence file, steps are enforced server-side, and the last gate is human.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-28T20:53:52Z",
       "archived": false,
       "stars": 0,
-      "openIssues": 0,
+      "openIssues": 8,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-08T14:16:28Z"
+      },
+      "dependabotPrs": 4,
+      "alerts": {
+        "enabled": true,
+        "critical": 1,
+        "high": 0,
+        "medium": 2,
+        "low": 1
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe",
+        "dependabot_backlog"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "dektivo",
+      "url": "https://github.com/techmefr/dektivo",
+      "description": "",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-28T19:42:11Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 1,
+      "pages": false,
+      "ci": {
+        "state": "none",
+        "since": null
+      },
+      "dependabotPrs": 1,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 1,
+        "medium": 0,
+        "low": 2
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "no_ci",
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "charpente",
+      "url": "https://github.com/techmefr/charpente",
+      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-28T19:42:10Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 8,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-28T13:15:09Z"
+      },
+      "dependabotPrs": 8,
+      "alerts": {
+        "enabled": true,
+        "critical": 7,
+        "high": 3,
+        "medium": 7,
+        "low": 2
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe",
+        "dependabot_backlog"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "maki-story",
+      "url": "https://github.com/techmefr/maki-story",
+      "description": "Maki Story: paper books read aloud by the people you love. Family audio books app where each voice has its own color. Nuxt 4 + Capacitor.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-28T19:38:27Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 11,
       "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-28T10:30:04Z"
+        "since": "2026-12-09T22:59:13Z"
+      },
+      "dependabotPrs": 1,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 1,
+        "medium": 0,
+        "low": 2
+      },
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-28T15:35:34Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-28T15:35:36Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -30,48 +179,18 @@
       "note": ""
     },
     {
-      "name": "lumia",
-      "url": "https://github.com/techmefr/lumia",
-      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-28T02:35:25Z",
-      "archived": false,
-      "stars": 4,
-      "openIssues": 12,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-14T13:04:58Z"
-      },
-      "dependabotPrs": 12,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 2,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe",
-        "dependabot_backlog"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-27T21:53:19Z",
+      "name": "techmefr",
+      "url": "https://github.com/techmefr/techmefr",
+      "description": "",
+      "language": "",
+      "pushedAt": "2026-12-28T10:30:29Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
-      "pages": true,
+      "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-27T21:53:21Z"
+        "since": "2026-12-28T10:30:04Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -107,65 +226,6 @@
         "high": 2,
         "medium": 2,
         "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "charpente",
-      "url": "https://github.com/techmefr/charpente",
-      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-24T05:40:32Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 7,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-28T13:15:09Z"
-      },
-      "dependabotPrs": 7,
-      "alerts": {
-        "enabled": true,
-        "critical": 7,
-        "high": 2,
-        "medium": 7,
-        "low": 0
-      },
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe",
-        "dependabot_backlog"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "forge-ops",
-      "url": "https://github.com/techmefr/forge-ops",
-      "description": "Story-driven board that runs coding agents (Claude Code, Codex) on user stories and refuses to let a story advance without proof: every story has a twin test story, every checkpoint needs an evidence file, steps are enforced server-side, and the last gate is human.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-23T15:00:37Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 7,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-08T14:16:28Z"
-      },
-      "dependabotPrs": 3,
-      "alerts": {
-        "enabled": true,
-        "critical": 1,
-        "high": 0,
-        "medium": 1,
-        "low": 1
       },
       "suggested": "maintain",
       "reasons": [
@@ -389,9 +449,9 @@
       "alerts": {
         "enabled": true,
         "critical": 1,
-        "high": 1,
+        "high": 2,
         "medium": 2,
-        "low": 0
+        "low": 2
       },
       "suggested": "maintain",
       "reasons": [
@@ -418,9 +478,9 @@
       "alerts": {
         "enabled": true,
         "critical": 0,
-        "high": 1,
+        "high": 2,
         "medium": 1,
-        "low": 0
+        "low": 2
       },
       "suggested": "maintain",
       "reasons": [
@@ -538,62 +598,6 @@
       },
       "suggested": "active",
       "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "maki-story",
-      "url": "https://github.com/techmefr/maki-story",
-      "description": "Maki Story: paper books read aloud by the people you love. Family audio books app where each voice has its own color. Nuxt 4 + Capacitor.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-09T22:59:11Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 10,
-      "pages": false,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-09T22:59:13Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "dektivo",
-      "url": "https://github.com/techmefr/dektivo",
-      "description": "",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-09T17:20:54Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": false,
-      "ci": {
-        "state": "none",
-        "since": null
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "suggested": "active",
-      "reasons": [
-        "no_ci"
-      ],
       "verdict": "active",
       "note": ""
     },
