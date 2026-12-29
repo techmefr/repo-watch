@@ -8,6 +8,7 @@ const messages = {
     language: 'Langue',
     summary: 'Synthèse',
     search: 'Rechercher',
+    filters: 'Filtres',
     verdictFilter: 'Verdict',
     all: 'Tous',
     caption: 'Dépôts publics et leur état de santé',
@@ -44,6 +45,7 @@ const messages = {
     language: 'Language',
     summary: 'Summary',
     search: 'Search',
+    filters: 'Filters',
     verdictFilter: 'Verdict',
     all: 'All',
     caption: 'Public repositories and their health',
@@ -90,7 +92,7 @@ const t = (path, values = {}) => {
   return Object.entries(values).reduce((out, [key, value]) => out.replaceAll(`{${key}}`, value), text ?? path)
 }
 
-const daysSince = (iso) => Math.floor((Temporal.Now.instant().epochMilliseconds - Temporal.Instant.from(iso).epochMilliseconds) / DAY)
+const daysSince = (iso) => Math.floor((Date.now() - Date.parse(iso)) / DAY)
 
 const ago = (iso) => {
   const days = daysSince(iso)
@@ -141,6 +143,9 @@ const renderStatic = () => {
   document.querySelectorAll('[data-i18n]').forEach((node) => {
     node.textContent = t(node.dataset.i18n)
   })
+  document.querySelectorAll('[data-i18n-label]').forEach((node) => {
+    node.setAttribute('aria-label', t(node.dataset.i18nLabel))
+  })
   document.title = t('title')
   const date = new Intl.DateTimeFormat(state.lang, { dateStyle: 'long', timeStyle: 'short' }).format(new Date(state.data.generatedAt))
   document.getElementById('generated').textContent = t('generated', { date, count: state.data.repos.length })
@@ -175,7 +180,7 @@ const renderChips = () => {
 
 const renderHead = () => {
   const cells = Object.keys(sorters).map((key) => {
-    const th = element('th', { scope: 'col' })
+    const th = element('th', { scope: 'col', role: 'columnheader' })
     th.setAttribute('aria-sort', state.sortKey === key ? state.sortDir : 'none')
     const button = element('button', { type: 'button', textContent: t(`columns.${key}`) })
     button.addEventListener('click', () => {
@@ -190,25 +195,31 @@ const renderHead = () => {
   document.getElementById('head').replaceChildren(...cells)
 }
 
+const valueCell = (column, text) => {
+  const cell = element('td', { role: 'cell', textContent: text })
+  cell.dataset.label = t(`columns.${column}`)
+  return cell
+}
+
 const renderRow = (repo) => {
-  const nameCell = element('td', {}, element('a', { href: repo.url, textContent: repo.name, rel: 'noopener' }))
+  const nameCell = element('td', { role: 'cell' }, element('a', { href: repo.url, textContent: repo.name, rel: 'noopener' }))
   if (repo.description) nameCell.append(element('span', { className: 'desc', textContent: repo.description }))
   if (repo.note) nameCell.append(element('span', { className: 'desc', textContent: repo.note }))
 
-  const verdictCell = element('td', {}, element('span', { className: `badge v-${repo.verdict}`, textContent: t(`verdicts.${repo.verdict}`) }))
+  const verdictCell = element('td', { role: 'cell' }, element('span', { className: `badge v-${repo.verdict}`, textContent: t(`verdicts.${repo.verdict}`) }))
   if (repo.reasons.length > 0) {
     verdictCell.append(element('ul', { className: 'reasons' }, ...repo.reasons.map((reason) => element('li', { textContent: t(`reasons.${reason}`) }))))
   }
 
   return element(
     'tr',
-    {},
+    { role: 'row' },
     nameCell,
     verdictCell,
-    element('td', { textContent: ago(repo.pushedAt) }),
-    element('td', { textContent: ciText(repo) }),
-    element('td', { textContent: String(repo.dependabotPrs) }),
-    element('td', { textContent: alertsText(repo) }),
+    valueCell('pushedAt', ago(repo.pushedAt)),
+    valueCell('ci', ciText(repo)),
+    valueCell('dependabotPrs', String(repo.dependabotPrs)),
+    valueCell('alerts', alertsText(repo)),
   )
 }
 

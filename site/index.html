@@ -33,7 +33,7 @@
       <ul class="cards" id="cards"></ul>
     </section>
 
-    <section class="tools" aria-label="Filtres">
+    <section class="tools" aria-label="Filtres" data-i18n-label="filters">
       <label class="search">
         <span data-i18n="search">Rechercher</span>
         <input type="search" id="search" autocomplete="off">
@@ -44,12 +44,12 @@
     </section>
 
     <div class="table-wrap" id="table" tabindex="-1">
-      <table>
+      <table role="table">
         <caption class="sr-only" data-i18n="caption">Dépôts publics et leur état de santé</caption>
-        <thead>
-          <tr id="head"></tr>
+        <thead role="rowgroup">
+          <tr id="head" role="row"></tr>
         </thead>
-        <tbody id="rows"></tbody>
+        <tbody id="rows" role="rowgroup"></tbody>
       </table>
       <p class="empty" id="empty" hidden data-i18n="empty">Aucun dépôt ne correspond.</p>
     </div>
