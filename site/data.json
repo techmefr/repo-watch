@@ -1,20 +1,48 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-29T13:02:40.592Z",
+  "generatedAt": "2026-12-29T13:35:39.876Z",
   "repos": [
+    {
+      "name": "lumia",
+      "url": "https://github.com/techmefr/lumia",
+      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T13:24:11Z",
+      "archived": false,
+      "stars": 4,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T13:21:58Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
     {
       "name": "repo-watch",
       "url": "https://github.com/techmefr/repo-watch",
       "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
       "language": "JavaScript",
-      "pushedAt": "2026-12-29T13:01:24Z",
+      "pushedAt": "2026-12-29T13:12:57Z",
       "archived": false,
       "stars": 0,
       "openIssues": 0,
       "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-29T13:01:25Z"
+        "since": "2026-12-29T13:12:58Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -28,36 +56,6 @@
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "lumia",
-      "url": "https://github.com/techmefr/lumia",
-      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-29T12:59:20Z",
-      "archived": false,
-      "stars": 4,
-      "openIssues": 7,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-29T11:38:17Z"
-      },
-      "dependabotPrs": 4,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "accepted": [],
-      "suggested": "maintain",
-      "reasons": [
-        "dependabot_backlog"
-      ],
-      "verdict": "maintain",
       "note": ""
     },
     {
