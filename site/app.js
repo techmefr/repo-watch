@@ -90,7 +90,7 @@ const t = (path, values = {}) => {
   return Object.entries(values).reduce((out, [key, value]) => out.replaceAll(`{${key}}`, value), text ?? path)
 }
 
-const daysSince = (iso) => Math.floor((Temporal.Now.instant().epochMilliseconds - Temporal.Instant.from(iso).epochMilliseconds) / DAY)
+const daysSince = (iso) => Math.floor((Date.now() - Date.parse(iso)) / DAY)
 
 const ago = (iso) => {
   const days = daysSince(iso)
