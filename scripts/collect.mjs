@@ -50,6 +50,18 @@ const alertCounts = (repo) => {
   return counts
 }
 
+const acceptedAlerts = (repo) => {
+  const alerts = tryGh(`repos/${OWNER}/${repo.name}/dependabot/alerts?state=dismissed&per_page=100`) ?? []
+  const accepted = new Map()
+  for (const alert of alerts) {
+    if (alert.dismissed_reason === 'inaccurate') continue
+    const id = alert.security_advisory.ghsa_id
+    const fix = alert.security_vulnerability.first_patched_version?.identifier ?? null
+    accepted.set(`${id} ${alert.security_vulnerability.package.name}`, { id, severity: alert.security_advisory.severity, fix })
+  }
+  return [...accepted.values()]
+}
+
 const suggest = (entry, now) => {
   const reasons = []
   const idleDays = daysSince(entry.pushedAt, now)
@@ -62,9 +74,12 @@ const suggest = (entry, now) => {
   if (entry.alerts.critical + entry.alerts.high > 0) reasons.push('alerts_severe')
   else if (entry.alerts.medium + entry.alerts.low > 0) reasons.push('alerts_open')
   if (entry.dependabotPrs > DEPENDABOT_BACKLOG) reasons.push('dependabot_backlog')
+  if (entry.accepted.some((alert) => alert.fix !== null)) reasons.push('accepted_fix')
+  if (entry.accepted.some((alert) => alert.fix === null)) reasons.push('alerts_accepted')
   if (idleDays > STALE_DAYS && (entry.ci.state !== 'success')) return { verdict: 'rebuild', reasons }
-  const needsCare = redDays > RED_CI_DAYS || reasons.includes('alerts_severe') || reasons.includes('dependabot_backlog')
+  const needsCare = redDays > RED_CI_DAYS || reasons.includes('alerts_severe') || reasons.includes('dependabot_backlog') || reasons.includes('accepted_fix')
   if (needsCare || entry.ci.state === 'failure' || reasons.includes('alerts_open')) return { verdict: 'maintain', reasons }
+  if (entry.accepted.length > 0) return { verdict: 'watch', reasons }
   if (idleDays > STALE_DAYS) return { verdict: 'dormant', reasons }
   return { verdict: 'active', reasons }
 }
@@ -98,6 +113,7 @@ const entries = repos.map((repo) => {
     ci: ciState(repo),
     dependabotPrs: dependabotPrs(repo),
     alerts: alertCounts(repo),
+    accepted: acceptedAlerts(repo),
   }
   const { verdict, reasons } = suggest(entry, now)
   const manual = overrides[repo.name]
