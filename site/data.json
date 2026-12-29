@@ -1,48 +1,20 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-29T13:35:39.876Z",
+  "generatedAt": "2026-12-29T14:32:58.430Z",
   "repos": [
     {
-      "name": "lumia",
-      "url": "https://github.com/techmefr/lumia",
-      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-29T13:24:11Z",
-      "archived": false,
-      "stars": 4,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-29T13:21:58Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "accepted": [],
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-29T13:12:57Z",
+      "name": "nidril",
+      "url": "https://github.com/techmefr/nidril",
+      "description": "",
+      "language": "Rust",
+      "pushedAt": "2026-12-29T14:32:05Z",
       "archived": false,
       "stars": 0,
-      "openIssues": 0,
-      "pages": true,
+      "openIssues": 1,
+      "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-29T13:12:58Z"
+        "since": "2026-12-29T14:02:36Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -63,14 +35,70 @@
       "url": "https://github.com/techmefr/maki-story",
       "description": "Maki Story: paper books read aloud by the people you love. Family audio books app where each voice has its own color. Nuxt 4 + Capacitor.",
       "language": "TypeScript",
-      "pushedAt": "2026-12-29T12:43:49Z",
+      "pushedAt": "2026-12-29T14:14:25Z",
       "archived": false,
       "stars": 0,
       "openIssues": 10,
       "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-09T22:59:13Z"
+        "since": "2026-12-29T12:41:42Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-29T13:36:55Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T13:36:57Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "lumia",
+      "url": "https://github.com/techmefr/lumia",
+      "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T13:24:11Z",
+      "archived": false,
+      "stars": 4,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T13:21:58Z"
       },
       "dependabotPrs": 0,
       "alerts": {
