@@ -1,22 +1,22 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-30T13:40:15.173Z",
+  "generatedAt": "2026-12-30T23:16:04.982Z",
   "repos": [
     {
-      "name": "portfolio",
-      "url": "https://github.com/techmefr/portfolio",
-      "description": "",
-      "language": "Astro",
-      "pushedAt": "2026-12-30T13:39:52Z",
+      "name": "nidril",
+      "url": "https://github.com/techmefr/nidril",
+      "description": "Self-hosted deployment and fleet orchestration for NixOS, in Rust (early preview)",
+      "language": "Rust",
+      "pushedAt": "2026-12-30T23:05:40Z",
       "archived": false,
       "stars": 0,
       "openIssues": 3,
-      "pages": true,
+      "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-17T02:51:58Z"
+        "since": "2026-12-30T20:46:10Z"
       },
-      "dependabotPrs": 0,
+      "dependabotPrs": 2,
       "alerts": {
         "enabled": false,
         "critical": 0,
@@ -31,20 +31,20 @@
       "note": ""
     },
     {
-      "name": "nidril",
-      "url": "https://github.com/techmefr/nidril",
-      "description": "Self-hosted deployment and fleet orchestration for NixOS, in Rust (early preview)",
-      "language": "Rust",
-      "pushedAt": "2026-12-30T13:38:18Z",
+      "name": "portfolio",
+      "url": "https://github.com/techmefr/portfolio",
+      "description": "",
+      "language": "Astro",
+      "pushedAt": "2026-12-30T17:22:57Z",
       "archived": false,
       "stars": 0,
-      "openIssues": 2,
-      "pages": false,
+      "openIssues": 3,
+      "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-30T12:52:15Z"
+        "since": "2026-12-30T17:22:00Z"
       },
-      "dependabotPrs": 2,
+      "dependabotPrs": 0,
       "alerts": {
         "enabled": false,
         "critical": 0,
@@ -63,14 +63,14 @@
       "url": "https://github.com/techmefr/kodilo",
       "description": "A collection of open-source developer tools that run entirely in your browser: no sign-up, no account, no tracking.",
       "language": "Astro",
-      "pushedAt": "2026-12-30T13:24:49Z",
+      "pushedAt": "2026-12-30T16:35:48Z",
       "archived": false,
       "stars": 0,
       "openIssues": 8,
       "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-29T11:48:04Z"
+        "since": "2026-12-30T16:35:49Z"
       },
       "dependabotPrs": 3,
       "alerts": {
@@ -86,6 +86,64 @@
         "alerts_severe"
       ],
       "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "forge-ops",
+      "url": "https://github.com/techmefr/forge-ops",
+      "description": "Story-driven board that runs coding agents (Claude Code, Codex) on user stories and refuses to let a story advance without proof: every story has a twin test story, every checkpoint needs an evidence file, steps are enforced server-side, and the last gate is human.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-30T16:21:53Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 5,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T11:38:11Z"
+      },
+      "dependabotPrs": 1,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_open"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-30T13:41:26Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-30T13:41:28Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
       "note": ""
     },
     {
@@ -135,7 +193,7 @@
         "enabled": true,
         "critical": 0,
         "high": 0,
-        "medium": 1,
+        "medium": 2,
         "low": 0
       },
       "accepted": [],
@@ -145,34 +203,6 @@
         "alerts_open"
       ],
       "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-29T23:06:07Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-29T23:06:09Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "accepted": [],
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
       "note": ""
     },
     {
@@ -194,7 +224,7 @@
         "enabled": true,
         "critical": 0,
         "high": 2,
-        "medium": 1,
+        "medium": 2,
         "low": 0
       },
       "accepted": [],
@@ -340,7 +370,7 @@
         "enabled": true,
         "critical": 0,
         "high": 2,
-        "medium": 1,
+        "medium": 2,
         "low": 0
       },
       "accepted": [],
@@ -400,13 +430,15 @@
         "enabled": true,
         "critical": 0,
         "high": 0,
-        "medium": 0,
+        "medium": 1,
         "low": 0
       },
       "accepted": [],
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_open"
+      ],
+      "verdict": "maintain",
       "note": ""
     },
     {
@@ -456,7 +488,7 @@
         "enabled": true,
         "critical": 0,
         "high": 2,
-        "medium": 1,
+        "medium": 2,
         "low": 0
       },
       "accepted": [],
@@ -465,34 +497,6 @@
         "alerts_severe"
       ],
       "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "forge-ops",
-      "url": "https://github.com/techmefr/forge-ops",
-      "description": "Story-driven board that runs coding agents (Claude Code, Codex) on user stories and refuses to let a story advance without proof: every story has a twin test story, every checkpoint needs an evidence file, steps are enforced server-side, and the last gate is human.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-29T11:41:32Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 4,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-29T11:38:11Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "accepted": [],
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
       "note": ""
     },
     {
@@ -628,7 +632,7 @@
         "enabled": true,
         "critical": 0,
         "high": 1,
-        "medium": 1,
+        "medium": 2,
         "low": 0
       },
       "accepted": [],
