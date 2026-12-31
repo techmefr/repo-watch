@@ -1,22 +1,168 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2026-12-30T23:16:04.982Z",
+  "generatedAt": "2026-12-31T13:53:38.172Z",
   "repos": [
+    {
+      "name": "maki-story",
+      "url": "https://github.com/techmefr/maki-story",
+      "description": "Maki Story: paper books read aloud by the people you love. Family audio books app where each voice has its own color. Nuxt 4 + Capacitor.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-31T13:36:40Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 12,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T12:41:42Z"
+      },
+      "dependabotPrs": 2,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 2,
+        "medium": 4,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "charpente",
+      "url": "https://github.com/techmefr/charpente",
+      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-31T13:09:02Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 3,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-29T11:38:05Z"
+      },
+      "dependabotPrs": 3,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 2,
+        "medium": 4,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
     {
       "name": "nidril",
       "url": "https://github.com/techmefr/nidril",
       "description": "Self-hosted deployment and fleet orchestration for NixOS, in Rust (early preview)",
       "language": "Rust",
-      "pushedAt": "2026-12-30T23:05:40Z",
+      "pushedAt": "2026-12-31T12:09:06Z",
       "archived": false,
       "stars": 0,
-      "openIssues": 3,
+      "openIssues": 4,
       "pages": false,
       "ci": {
         "state": "success",
-        "since": "2026-12-30T20:46:10Z"
+        "since": "2026-12-31T12:02:17Z"
       },
       "dependabotPrs": 2,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "kodilo",
+      "url": "https://github.com/techmefr/kodilo",
+      "description": "A collection of open-source developer tools that run entirely in your browser: no sign-up, no account, no tracking.",
+      "language": "Astro",
+      "pushedAt": "2026-12-31T11:15:13Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 8,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-30T16:35:49Z"
+      },
+      "dependabotPrs": 3,
+      "alerts": {
+        "enabled": true,
+        "critical": 0,
+        "high": 1,
+        "medium": 5,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "maintain",
+      "reasons": [
+        "alerts_severe"
+      ],
+      "verdict": "maintain",
+      "note": ""
+    },
+    {
+      "name": "techmefr",
+      "url": "https://github.com/techmefr/techmefr",
+      "description": "",
+      "language": "",
+      "pushedAt": "2026-12-31T09:55:36Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": false,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-31T09:55:14Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-30T23:16:52Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2026-12-30T23:16:54Z"
+      },
+      "dependabotPrs": 0,
       "alerts": {
         "enabled": false,
         "critical": 0,
@@ -38,7 +184,7 @@
       "pushedAt": "2026-12-30T17:22:57Z",
       "archived": false,
       "stars": 0,
-      "openIssues": 3,
+      "openIssues": 4,
       "pages": true,
       "ci": {
         "state": "success",
@@ -56,36 +202,6 @@
       "suggested": "active",
       "reasons": [],
       "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "kodilo",
-      "url": "https://github.com/techmefr/kodilo",
-      "description": "A collection of open-source developer tools that run entirely in your browser: no sign-up, no account, no tracking.",
-      "language": "Astro",
-      "pushedAt": "2026-12-30T16:35:48Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 8,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-30T16:35:49Z"
-      },
-      "dependabotPrs": 3,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 1,
-        "medium": 2,
-        "low": 0
-      },
-      "accepted": [],
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
       "note": ""
     },
     {
@@ -116,62 +232,6 @@
         "alerts_open"
       ],
       "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-30T13:41:26Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-30T13:41:28Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "accepted": [],
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "techmefr",
-      "url": "https://github.com/techmefr/techmefr",
-      "description": "",
-      "language": "",
-      "pushedAt": "2026-12-30T10:01:28Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": false,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-30T10:00:55Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "accepted": [],
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
       "note": ""
     },
     {
@@ -206,36 +266,6 @@
       "note": ""
     },
     {
-      "name": "maki-story",
-      "url": "https://github.com/techmefr/maki-story",
-      "description": "Maki Story: paper books read aloud by the people you love. Family audio books app where each voice has its own color. Nuxt 4 + Capacitor.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-29T20:16:37Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 11,
-      "pages": false,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-29T12:41:42Z"
-      },
-      "dependabotPrs": 1,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 2,
-        "medium": 2,
-        "low": 0
-      },
-      "accepted": [],
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
       "name": "lumia",
       "url": "https://github.com/techmefr/lumia",
       "description": "Self-hosted RSS reader that strips articles down to the article, summarises them, and learns your tastes. FastAPI + SvelteKit, with playlists, TTS and saved reading position.",
@@ -254,37 +284,7 @@
         "enabled": true,
         "critical": 0,
         "high": 2,
-        "medium": 2,
-        "low": 0
-      },
-      "accepted": [],
-      "suggested": "maintain",
-      "reasons": [
-        "alerts_severe"
-      ],
-      "verdict": "maintain",
-      "note": ""
-    },
-    {
-      "name": "charpente",
-      "url": "https://github.com/techmefr/charpente",
-      "description": "Pure CSS skeleton loaders shaped by your page layout: no runtime JS, 20 themes, seven motions and timing in one config, dark mode and seasonal themes by date.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-29T20:12:20Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 2,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-29T11:38:05Z"
-      },
-      "dependabotPrs": 2,
-      "alerts": {
-        "enabled": true,
-        "critical": 0,
-        "high": 2,
-        "medium": 2,
+        "medium": 3,
         "low": 0
       },
       "accepted": [],
@@ -370,7 +370,7 @@
         "enabled": true,
         "critical": 0,
         "high": 2,
-        "medium": 2,
+        "medium": 3,
         "low": 0
       },
       "accepted": [],
@@ -488,7 +488,7 @@
         "enabled": true,
         "critical": 0,
         "high": 2,
-        "medium": 2,
+        "medium": 3,
         "low": 0
       },
       "accepted": [],
@@ -632,7 +632,7 @@
         "enabled": true,
         "critical": 0,
         "high": 1,
-        "medium": 2,
+        "medium": 4,
         "low": 0
       },
       "accepted": [],
