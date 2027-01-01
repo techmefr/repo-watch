@@ -1,20 +1,48 @@
 {
   "owner": "techmefr",
-  "generatedAt": "2027-01-01T14:29:43.569Z",
+  "generatedAt": "2027-01-01T23:15:02.819Z",
   "repos": [
     {
       "name": "nidril",
       "url": "https://github.com/techmefr/nidril",
       "description": "Self-hosted deployment and fleet orchestration for NixOS, in Rust (early preview)",
       "language": "Rust",
-      "pushedAt": "2027-01-01T14:14:24Z",
+      "pushedAt": "2027-01-01T22:12:35Z",
       "archived": false,
       "stars": 0,
-      "openIssues": 1,
+      "openIssues": 0,
       "pages": false,
       "ci": {
         "state": "success",
-        "since": "2027-01-01T13:31:46Z"
+        "since": "2027-01-01T22:12:38Z"
+      },
+      "dependabotPrs": 0,
+      "alerts": {
+        "enabled": false,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "accepted": [],
+      "suggested": "active",
+      "reasons": [],
+      "verdict": "active",
+      "note": ""
+    },
+    {
+      "name": "repo-watch",
+      "url": "https://github.com/techmefr/repo-watch",
+      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
+      "language": "JavaScript",
+      "pushedAt": "2027-01-01T14:30:32Z",
+      "archived": false,
+      "stars": 0,
+      "openIssues": 0,
+      "pages": true,
+      "ci": {
+        "state": "success",
+        "since": "2027-01-01T14:30:34Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -71,34 +99,6 @@
       "ci": {
         "state": "success",
         "since": "2026-12-30T17:22:00Z"
-      },
-      "dependabotPrs": 0,
-      "alerts": {
-        "enabled": false,
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
-      "accepted": [],
-      "suggested": "active",
-      "reasons": [],
-      "verdict": "active",
-      "note": ""
-    },
-    {
-      "name": "repo-watch",
-      "url": "https://github.com/techmefr/repo-watch",
-      "description": "Static dashboard of my public repositories: activity, CI, Dependabot and a keep/maintain/rebuild/archive verdict",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-31T23:10:14Z",
-      "archived": false,
-      "stars": 0,
-      "openIssues": 0,
-      "pages": true,
-      "ci": {
-        "state": "success",
-        "since": "2026-12-31T23:10:15Z"
       },
       "dependabotPrs": 0,
       "alerts": {
@@ -656,7 +656,7 @@
       "pages": true,
       "ci": {
         "state": "success",
-        "since": "2026-12-09T17:13:36Z"
+        "since": "2026-11-13T15:28:27Z"
       },
       "dependabotPrs": 0,
       "alerts": {
